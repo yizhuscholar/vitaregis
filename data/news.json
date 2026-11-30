@@ -1,6 +1,128 @@
 {
-  "updated": "2026-11-29T19:01:42.795877+00:00",
+  "updated": "2026-11-30T23:56:15.295534+00:00",
   "items": [
+    {
+      "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+      "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "source": "STAT",
+      "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+      "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "source": "STAT",
+      "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "How OntarioMD Is Taking Privacy Vetting and Contract Negotiations Off Physicians’ Plates",
+      "url": "https://www.healthcareittoday.com/2026/11/30/how-ontariomd-is-taking-privacy-vetting-and-contract-negotiations-off-physicians-plates/",
+      "date": "2026-11-30",
+      "source": "Healthcare IT Today",
+      "summary": "Expecting individual physicians to audit vendor security and negotiate liability clauses is a broken model that stalls safe digital health adoption. At DHC2026, OntarioMD General Counsel and Chief Privacy Officer Ariane…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Making Medical Practices More Efficient Without Replacing the Human Touch",
+      "url": "https://www.healthcareittoday.com/2026/11/30/making-medical-practices-more-efficient-without-replacing-the-human-touch/",
+      "date": "2026-11-30",
+      "source": "Healthcare IT Today",
+      "summary": "AI promises to make medical practices more efficient, reduce staffing costs, and automate administrative work. But does that mean practices should replace their front desk staff with AI phone bots? Not so fast. While AI…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "UHS to sell South Carolina hospital to Piedmont for $500M",
+      "url": "https://www.healthcaredive.com/news/uhs-to-sell-south-carolina-hospital-to-piedmont-for-500m/875867/",
+      "date": "2026-11-30",
+      "source": "Healthcare Dive",
+      "summary": "UHS is offloading its only acute care hospital in the Palmetto State as the health system bets on shedding isolated markets ahead of Medicaid funding cuts.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "The Line Regulators are Drawing Around AI in Behavioral Health",
+      "url": "https://www.healthcareittoday.com/2026/11/30/the-line-regulators-are-drawing-around-ai-in-behavioral-health/",
+      "date": "2026-11-30",
+      "source": "Healthcare IT Today",
+      "summary": "The following is a guest article by Shanna Dugan, MS, LPC-S, LCDC, BBA, Managing Director of Healthcare Products at ARGO When it comes to behavioral healthcare, we are interested in technology largely for its potential…",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Emergence Announces Acquisition of Clinect Healthcare | Carenet Health Acquires Orbita | Sopris Capital Acquires Blackford Analysis",
+      "url": "https://www.healthcareittoday.com/2026/11/30/emergence-announces-acquisition-of-clinect-healthcare-carenet-health-acquires-orbita-sopris-capital-acquires-blackford-analysis/",
+      "date": "2026-11-30",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Emergence Announces Acquisition of Clinect Healthcare to Accelerate…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "5 ways to improve your patient comms strategy, starting today",
+      "url": "https://www.healthcaredive.com/spons/5-ways-to-improve-your-patient-comms-strategy-starting-today/875435/",
+      "date": "2026-11-30",
+      "source": "Healthcare Dive",
+      "summary": "Missed calls cost half of healthcare practices $50,000 or more monthly. These five strategies can help you recapture that revenue.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+      "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "source": "STAT",
+      "summary": "“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "source": "STAT",
+      "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave",
+      "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "source": "STAT",
+      "summary": "The Medicare Advantage industry is staring down a future that could cut tens of billions of dollars annually from budgets.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Morning Headlines 11/30/26",
+      "url": "https://histalk2.com/2026/11/29/morning-headlines-11-30-26/",
+      "date": "2026-11-30",
+      "source": "HIStalk",
+      "summary": "Dayton Children’s Hospital sued in federal court over use of AI tool A proposed federal class action alleges that Dayton Children’s Hospital used Abridge’s ambient AI tool to record children’s medical visits without…",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "Beyond the Scribe: The “360 Clinic Visit” & Ontario’s Centralized EMR Push for Primary Care",
       "url": "https://www.healthcareittoday.com/2026/11/27/beyond-the-scribe-the-360-clinic-visit-ontarios-centralized-emr-push-for-primary-care/",
@@ -32,16 +154,6 @@
       ]
     },
     {
-      "title": "Healthleap Raises $38M | Symmetric Health Solutions Secures Significant Growth Investment",
-      "url": "https://www.healthcareittoday.com/2026/11/27/healthleap-raises-38m-symmetric-health-solutions-secures-significant-growth-investment/",
-      "date": "2026-11-27",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Healthleap Raises $38M to Help Hospitals Find Patients with…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
       "title": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
       "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss",
       "date": "2026-11-27",
@@ -62,16 +174,6 @@
       ]
     },
     {
-      "title": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-      "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
-      "date": "2026-11-25",
-      "source": "STAT",
-      "summary": "Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
       "url": "https://www.healthcaredive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875783/",
       "date": "2026-11-25",
@@ -79,36 +181,6 @@
       "summary": "Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls.",
       "tags": [
         "pol"
-      ]
-    },
-    {
-      "title": "Tucuvi Uses AI to Automate Work and Expand Clinical Capacity",
-      "url": "https://www.healthcareittoday.com/2026/11/25/tucuvi-uses-ai-to-automate-work-and-expand-clinical-capacity/",
-      "date": "2026-11-25",
-      "source": "Healthcare IT Today",
-      "summary": "Tucuvi offers a broad palatte of tools for automation. María González Manso, Co-founder and CEO, describes in our interview at CHIME Fall Forum how Tucuvi hopes to go beyond automation to “augment what clinicians can…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Healthcare IT Infrastructure is Becoming a Strategic Decision: What Leaders Need to Consider Before the Next Technology Investment",
-      "url": "https://www.healthcareittoday.com/2026/11/25/healthcare-it-infrastructure-is-becoming-a-strategic-decision-what-leaders-need-to-consider-before-the-next-technology-investment/",
-      "date": "2026-11-25",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Shammi Thakur, Research Director at Vyansa Intelligence Healthcare organizations often treat infrastructure as a technical refresh: replace aging hardware, renew software, expand…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "STAT+: We’re reading about BioNTech founders’ oncology startup, a long-acting GSK drug, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss",
-      "date": "2026-11-25",
-      "source": "STAT",
-      "summary": "The cofounders of BioNTech are in talks to raise about $1 billion for a new oncology company",
-      "tags": [
-        "biz"
       ]
     },
     {
@@ -137,56 +209,6 @@
       "date": "2026-11-24",
       "source": "Healthcare Dive",
       "summary": "While rural healthcare providers are managing to meet the rising demand for chronic care, upcoming Medicaid cuts could complicate matters.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about Sanofi buying Insmed, Roche touting its breast cancer pill, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss",
-      "date": "2026-11-24",
-      "source": "STAT",
-      "summary": "Sanofi is buying the biotech Insmed for $41 billion, the largest biopharma acquisition in years and one that will give the French firm two new approved drugs",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "STAT+: Roche’s potential breast cancer blockbuster drug wins second FDA nod",
-      "url": "https://www.statnews.com/2026/11/24/biotech-news-roche-potential-breast-cancer-blockbluster-drug-wins-second-fda-nod/?utm_campaign=rss",
-      "date": "2026-11-24",
-      "source": "STAT",
-      "summary": "Roche's breast cancer pill has picked up its second FDA clearance in a week, this time in early-stage breast cancer for use after surgery.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026",
-      "url": "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss",
-      "date": "2026-11-24",
-      "source": "STAT",
-      "summary": "In this edition of STAT Health Tech: Alaskan hospitals using AI to improve stroke care, a look ahead at RSNA 2026, and peptides go mainstream.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Who oversees digital health? Providers face a regulatory maze",
-      "url": "https://www.healthcaredive.com/news/who-oversees-digital-health-providers-face-a-regulatory-maze/875549/",
-      "date": "2026-11-24",
-      "source": "Healthcare Dive",
-      "summary": "Federal agencies split oversight of digital health tools, while states add their own rules on top. Experts explain how providers can navigate both without tripping up.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: In a rare move, the FDA cites two drugmakers for failing to report clinical trial results to a database",
-      "url": "https://www.statnews.com/pharmalot/2026/11/24/fda-cites-two-drugmakers-for-failing-to-report-clinical-trial-results/?utm_campaign=rss",
-      "date": "2026-11-24",
-      "source": "STAT",
-      "summary": "For the first time in more than a year, the FDA sent notices to companies for failing to report required clinical trial information.",
       "tags": [
         "pol"
       ]
