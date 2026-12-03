@@ -1,6 +1,149 @@
 {
-  "updated": "2026-12-02T08:32:25.641354+00:00",
+  "updated": "2026-12-03T13:08:35.491243+00:00",
   "items": [
+    {
+      "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
+      "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
+      "date": "2026-12-03",
+      "source": "STAT",
+      "summary": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: As Medicaid work requirements loom, states face uncertainty about how to proceed",
+      "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/?utm_campaign=rss",
+      "date": "2026-12-03",
+      "source": "STAT",
+      "summary": "Less than a month before new Medicaid work requirements are supposed to take effect, many states are still struggling with how to implement them.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "source": "STAT",
+      "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Healthcare AI News 12/2/26",
+      "url": "https://histalk2.com/2026/12/02/healthcare-ai-news-12-2-26/",
+      "date": "2026-12-02",
+      "source": "HIStalk",
+      "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Rackspace Focuses on Healthcare Cloud Continuity and AI Innovation",
+      "url": "https://www.healthcareittoday.com/2026/12/02/rackspace-focuses-on-healthcare-cloud-continuity-and-ai-innovation/",
+      "date": "2026-12-02",
+      "source": "Healthcare IT Today",
+      "summary": "Rackspace has been hosting clients on its systems since before the term “cloud” was invented. Dr. Zafar Chaudry, Chief Digital Health Officer at Rackspace, says they recognize that cloud vendors have to move beyond…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "AI Should Make You Smarter, Not Replace Your Thinking",
+      "url": "https://www.healthcareittoday.com/2026/12/02/ai-should-make-you-smarter-not-replace-your-thinking/",
+      "date": "2026-12-02",
+      "source": "Healthcare IT Today",
+      "summary": "Don Woodlock, President at InterSystems, sat down with us at the CHIME Fall Forum to offer some practical advice on the safe and productive use of AI in health care. His philosophy is that AI can augment human…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Hundreds of thousands of immigrants face Medicare loss from Big Beautiful Bill",
+      "url": "https://www.healthcaredive.com/news/thousands-of-immigrants-face-medicare-loss-from-big-beautiful-bill/876126/",
+      "date": "2026-12-02",
+      "source": "Healthcare Dive",
+      "summary": "Far more beneficiaries than the CMS initially projected are at risk of losing coverage by Feb. 1, as the agency verifies eligibility under new immigration status requirements, according to the KFF.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+      "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "source": "STAT",
+      "summary": "In this edition of STAT's AI Prognosis: Tackling AI-driven coding inflation, ChatGPT's health privacy surprise, and more health AI news.",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "CHAI’s CEO on how state AI sandboxes could fill the evidence gap",
+      "url": "https://www.healthcaredive.com/news/chais-ceo-on-how-state-ai-sandboxes-could-fill-the-evidence-gap/876124/",
+      "date": "2026-12-02",
+      "source": "Healthcare Dive",
+      "summary": "States are racing ahead with sandboxes to test healthcare AI as federal regulation stalls. But the Coalition for Health AI’s Brian Anderson says the industry's biggest obstacle isn't policy, it's proof that these tools…",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "source": "STAT",
+      "summary": "AbbVie reported mixed efficacy signals from a mid-stage study of its experimental psychedelic depression drug bretisilocin",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+      "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "source": "STAT",
+      "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+      "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "source": "STAT",
+      "summary": "The biotech CatalYm said it had raised roughly $153 million in new funding to cover new trials for its closely watched experimental cancer medicine.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+      "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "source": "STAT",
+      "summary": "“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract",
+      "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "source": "STAT",
+      "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work.",
+      "tags": [
+        "pol"
+      ]
+    },
     {
       "title": "Morning Headlines 12/2/26",
       "url": "https://histalk2.com/2026/12/01/morning-headlines-12-2-26/",
@@ -9,37 +152,6 @@
       "summary": "Healthcare Unicorn Faces Second Security Incident in Months Bloomberg reports that Assort Health, which sells AI voice agents to healthcare providers, is investigating what data an intruder accessed on November 9 and…",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
-      "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
-      "date": "2026-12-01",
-      "source": "STAT",
-      "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "News 12/2/26",
-      "url": "https://histalk2.com/2026/12/01/news-12-2-26/",
-      "date": "2026-12-01",
-      "source": "HIStalk",
-      "summary": "Top News Bloomberg reports that Assort Health, which sells AI voice agents to healthcare providers, is investigating what data an intruder accessed on November 9 and which customers were affected. A third-party…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
-      "date": "2026-12-01",
-      "source": "STAT",
-      "summary": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
-      "tags": [
-        "ai",
-        "pol"
       ]
     },
     {
@@ -63,6 +175,16 @@
       ]
     },
     {
+      "title": "DEA finalizes telehealth prescribing framework for controlled substances",
+      "url": "https://www.healthcaredive.com/news/dea-finalizes-telehealth-prescribing-framework-for-controlled-substances/876012/",
+      "date": "2026-12-01",
+      "source": "Healthcare Dive",
+      "summary": "The final rule creates two special registration pathways for clinicians to prescribe some controlled substances virtually without a prior in-person exam. But telehealth lobbyists say some provisions could curb access to…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
       "title": "Accuity Uses Human Validated AI to Improve Clinical Documentation and Financial Performance",
       "url": "https://www.healthcareittoday.com/2026/12/01/accuity-uses-human-validated-ai-to-improve-clinical-documentation-and-financial-performance/",
       "date": "2026-12-01",
@@ -74,16 +196,6 @@
       ]
     },
     {
-      "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
-      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
-      "date": "2026-12-01",
-      "source": "STAT",
-      "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "Where a Clinic’s AI Receptionist Should Stop",
       "url": "https://www.healthcareittoday.com/2026/12/01/where-a-clinics-ai-receptionist-should-stop/",
       "date": "2026-12-01",
@@ -91,36 +203,6 @@
       "summary": "The following is a guest article by Alvin Cheng, Founder of TalkToMedi A clinic can answer more routine calls without asking software to make clinical decisions. The difficult part is not recognizing a caller’s words.…",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "STAT+: At Epic, Judy Faulkner is firmly in control",
-      "url": "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/?utm_campaign=rss",
-      "date": "2026-12-01",
-      "source": "STAT",
-      "summary": "In this edition of STAT Health Tech: A profile of Epic CEO, Judy Faulkner, DEA finalizes telemedicine rule, and updates from RSNA 2026.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/?utm_campaign=rss",
-      "date": "2026-12-01",
-      "source": "STAT",
-      "summary": "Sara Brenner, a preventive medicine physician and ally of the MAHA movement, has been appointed acting head of the FDA",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: FDA sees Candel’s prostate cancer data as insufficient",
-      "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
-      "date": "2026-12-01",
-      "source": "STAT",
-      "summary": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why.",
-      "tags": [
-        "pol"
       ]
     },
     {
@@ -144,66 +226,6 @@
       ]
     },
     {
-      "title": "HIStalk’s Monthly Health Tech Market Snapshot – November 2026",
-      "url": "https://histalk2.com/2026/11/30/histalks-monthly-health-tech-market-snapshot-november-2026/",
-      "date": "2026-12-01",
-      "source": "HIStalk",
-      "summary": "A monthly breakdown of health IT’s most notable mergers and acquisitions, capital raises, and private equity buyout transactions largely based on announcements featured in HIStalk between November 1 and November 20.…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-      "date": "2026-12-01",
-      "source": "STAT",
-      "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
-      "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
-      "date": "2026-11-30",
-      "source": "STAT",
-      "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
-      "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
-      "date": "2026-11-30",
-      "source": "STAT",
-      "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "How OntarioMD Is Taking Privacy Vetting and Contract Negotiations Off Physicians’ Plates",
-      "url": "https://www.healthcareittoday.com/2026/11/30/how-ontariomd-is-taking-privacy-vetting-and-contract-negotiations-off-physicians-plates/",
-      "date": "2026-11-30",
-      "source": "Healthcare IT Today",
-      "summary": "Expecting individual physicians to audit vendor security and negotiate liability clauses is a broken model that stalls safe digital health adoption. At DHC2026, OntarioMD General Counsel and Chief Privacy Officer Ariane…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Making Medical Practices More Efficient Without Replacing the Human Touch",
-      "url": "https://www.healthcareittoday.com/2026/11/30/making-medical-practices-more-efficient-without-replacing-the-human-touch/",
-      "date": "2026-11-30",
-      "source": "Healthcare IT Today",
-      "summary": "AI promises to make medical practices more efficient, reduce staffing costs, and automate administrative work. But does that mean practices should replace their front desk staff with AI phone bots? Not so fast. While AI…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "title": "UHS to sell South Carolina hospital to Piedmont for $500M",
       "url": "https://www.healthcaredive.com/news/uhs-to-sell-south-carolina-hospital-to-piedmont-for-500m/875867/",
       "date": "2026-11-30",
@@ -212,47 +234,6 @@
       "tags": [
         "biz",
         "pol"
-      ]
-    },
-    {
-      "title": "The Line Regulators are Drawing Around AI in Behavioral Health",
-      "url": "https://www.healthcareittoday.com/2026/11/30/the-line-regulators-are-drawing-around-ai-in-behavioral-health/",
-      "date": "2026-11-30",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Shanna Dugan, MS, LPC-S, LCDC, BBA, Managing Director of Healthcare Products at ARGO When it comes to behavioral healthcare, we are interested in technology largely for its potential…",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
-      "title": "Emergence Announces Acquisition of Clinect Healthcare | Carenet Health Acquires Orbita | Sopris Capital Acquires Blackford Analysis",
-      "url": "https://www.healthcareittoday.com/2026/11/30/emergence-announces-acquisition-of-clinect-healthcare-carenet-health-acquires-orbita-sopris-capital-acquires-blackford-analysis/",
-      "date": "2026-11-30",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Emergence Announces Acquisition of Clinect Healthcare to Accelerate…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "5 ways to improve your patient comms strategy, starting today",
-      "url": "https://www.healthcaredive.com/spons/5-ways-to-improve-your-patient-comms-strategy-starting-today/875435/",
-      "date": "2026-11-30",
-      "source": "Healthcare Dive",
-      "summary": "Missed calls cost half of healthcare practices $50,000 or more monthly. These five strategies can help you recapture that revenue.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Inside HLTH 2026",
-      "url": "https://www.healthcaredive.com/news/inside-hlth-conference-2026/875665/",
-      "date": "2026-11-25",
-      "source": "Healthcare Dive",
-      "summary": "From care delivery to costs, AI is reshaping every corner of healthcare. Healthcare Dive's reporters break down the biggest questions and takeaways from this year's HLTH.",
-      "tags": [
-        "ai"
       ]
     }
   ]

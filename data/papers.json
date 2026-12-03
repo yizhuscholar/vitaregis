@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T08:32:25.641354+00:00",
+  "updated": "2026-12-03T13:08:35.491243+00:00",
   "items": [
+    {
+      "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
+      "authors": "Nur Sunar, Bradley R. Staats",
+      "journal": "Management Science",
+      "year": 2026,
+      "url": "https://doi.org/10.1287/mnsc.2023.04262",
+      "utd": true,
+      "ft": true
+    },
     {
       "title": "Health Shocks and Annuity Choices",
       "authors": "Johannes Hagen, Michal Hodor, Abigail Hurwitz",
@@ -25,15 +34,6 @@
       "journal": "Management Science",
       "year": 2026,
       "url": "https://doi.org/10.1287/mnsc.2024.06422",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "The Power of Data: Assessing Primary Care Performance Using Routinely Collected Emergency Department Data",
-      "authors": "Nicos Savva, Sandra Sülz, Mark Kinirons, Emer Sutherland et al.",
-      "journal": "Management Science",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/mnsc.2023.03234",
       "utd": true,
       "ft": true
     },
@@ -101,6 +101,15 @@
       "ft": true
     },
     {
+      "title": "EXPRESS: The Rise of Cross-Asset Supply Chain Linkages: Do Stock Investors Care about Global Commodity Risk?",
+      "authors": "Chenchen Li, Liangfei Qiu, Jiaqi Jiang",
+      "journal": "Production and Operations Management",
+      "year": 2026,
+      "url": "https://doi.org/10.1177/10591478261515527",
+      "utd": false,
+      "ft": true
+    },
+    {
       "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
       "authors": "Harsha Chamara Hewage, Bahman Rostami-Tabar, Aris Syntetos, Federico Liberatore et al.",
       "journal": "Production and Operations Management",
@@ -124,15 +133,6 @@
       "journal": "Production and Operations Management",
       "year": 2026,
       "url": "https://doi.org/10.1177/10591478261505549",
-      "utd": false,
-      "ft": true
-    },
-    {
-      "title": "What drives physician efficiency? Evidence from emergency department operations",
-      "authors": "Raha Imanirad, Soroush Saghafian, Stephen J Traub, Nicole R Hodgson",
-      "journal": "Production and Operations Management",
-      "year": 2026,
-      "url": "https://doi.org/10.1177/10591478261504131",
       "utd": false,
       "ft": true
     },
