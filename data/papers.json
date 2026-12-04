@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:08:35.491243+00:00",
+  "updated": "2026-12-04T19:37:37.539429+00:00",
   "items": [
     {
       "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
@@ -7,6 +7,15 @@
       "journal": "Management Science",
       "year": 2026,
       "url": "https://doi.org/10.1287/mnsc.2023.04262",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Can Information Sharing Reduce Diagnostic Disparate Impact? Evidence from a Health Information Exchange",
+      "authors": "Minghong Yuan, Indranil Bardhan, Wen Wen",
+      "journal": "Management Science",
+      "year": 2026,
+      "url": "https://doi.org/10.1287/mnsc.2024.05617",
       "utd": true,
       "ft": true
     },
@@ -25,15 +34,6 @@
       "journal": "Management Science",
       "year": 2026,
       "url": "https://doi.org/10.1287/mnsc.2022.02547",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "The Impacts of “Baby-Friendly” Hospital Designations",
-      "authors": "Orgül Öztürk, Danna Thomas, Lindsey Woodworth",
-      "journal": "Management Science",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/mnsc.2024.06422",
       "utd": true,
       "ft": true
     },
@@ -98,42 +98,6 @@
       "year": 2026,
       "url": "https://doi.org/10.1287/opre.2023.0438",
       "utd": true,
-      "ft": true
-    },
-    {
-      "title": "EXPRESS: The Rise of Cross-Asset Supply Chain Linkages: Do Stock Investors Care about Global Commodity Risk?",
-      "authors": "Chenchen Li, Liangfei Qiu, Jiaqi Jiang",
-      "journal": "Production and Operations Management",
-      "year": 2026,
-      "url": "https://doi.org/10.1177/10591478261515527",
-      "utd": false,
-      "ft": true
-    },
-    {
-      "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
-      "authors": "Harsha Chamara Hewage, Bahman Rostami-Tabar, Aris Syntetos, Federico Liberatore et al.",
-      "journal": "Production and Operations Management",
-      "year": 2026,
-      "url": "https://doi.org/10.1177/10591478261511731",
-      "utd": false,
-      "ft": true
-    },
-    {
-      "title": "Bounded rationality in public healthcare competition",
-      "authors": "Yu Zhang, Hao Wu, Zhongbin Wang",
-      "journal": "Production and Operations Management",
-      "year": 2026,
-      "url": "https://doi.org/10.1177/10591478261510191",
-      "utd": false,
-      "ft": true
-    },
-    {
-      "title": "EXPRESS: Bridging the Gap: The Impact of Online Booking of Healthcare Appointments Service",
-      "authors": "Liuyi He, Jifeng Luo, Panpan Wang, Zhiyan Wu et al.",
-      "journal": "Production and Operations Management",
-      "year": 2026,
-      "url": "https://doi.org/10.1177/10591478261505549",
-      "utd": false,
       "ft": true
     },
     {
@@ -263,24 +227,6 @@
       "ft": true
     },
     {
-      "title": "Information processing, mutual understanding, and organization design in healthcare",
-      "authors": "John Joseph, Alex James Wilson, Jay Park, Daniel Chow",
-      "journal": "Strategic Management Journal",
-      "year": 2026,
-      "url": "https://doi.org/10.1002/smj.70116",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Transactive Memory Systems and Hospital Trauma Team Performance: Shared Experience in Action Teams",
-      "authors": "Linda Argote, Jerry Guo, Ki-Won Haan, Matthew R. Rosengart et al.",
-      "journal": "Organization Science",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/orsc.2024.19022",
-      "utd": true,
-      "ft": true
-    },
-    {
       "title": "Dynamic Control of Service Systems with Returns: Application to Design of Postdischarge Hospital Readmission Prevention Programs",
       "authors": "Timothy C. Y. Chan, Simon Y. Huang, Vahid Sarhangian",
       "journal": "Operations Research",
@@ -290,65 +236,11 @@
       "ft": true
     },
     {
-      "title": "Operational Process and Agency Considerations in Managing Emerging Technologies in Healthcare",
-      "authors": "Elliot Bendoly, Meng Li, Jeffrey Smith, Paul A. Pavlou",
-      "journal": "Journal of Operations Management",
-      "year": 2025,
-      "url": "https://doi.org/10.1002/joom.70029",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Unlocking Privacy in Healthcare: The Impact of Explanations on Privacy Concerns and Self‐Disclosure to Conversational Technologies",
-      "authors": "Hashai Papneja, Sarv Devaraj",
-      "journal": "Journal of Operations Management",
-      "year": 2025,
-      "url": "https://doi.org/10.1002/joom.70026",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "A Model of Hospital Patient Engagement for Value Co‐Creation: Does It Affect Performance? A U.S. Hospital Industry Study",
-      "authors": "Shawnee K. Vickery, Matthew J. Castel, Sriram Narayanan, Mariana L. Nicolae",
-      "journal": "Journal of Operations Management",
-      "year": 2025,
-      "url": "https://doi.org/10.1002/joom.70019",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "On Telemedicine Reimbursements and Hospital Adoption: A Policy Analysis Using Causal Inference Methods",
-      "authors": "Kang Bok Lee, Andrew Hildebrandt, Nitish Patidar, Shashank Rao",
-      "journal": "Journal of Operations Management",
-      "year": 2025,
-      "url": "https://doi.org/10.1002/joom.70021",
-      "utd": true,
-      "ft": true
-    },
-    {
       "title": "Judgmental Bot: Conversational Agents in Online Mental Health Screening",
       "authors": "Ryan Raimi, Antino Kim, Sezgin Ayabakan, Alan R. Dennis",
       "journal": "MIS Quarterly",
       "year": 2025,
       "url": "https://doi.org/10.25300/misq/2025/18555",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Algorithmic Recommendation Tools and Experiential Learning in Clinical Care",
-      "authors": "Shirish Sundaresan, Isin Guler",
-      "journal": "Organization Science",
-      "year": 2025,
-      "url": "https://doi.org/10.1287/orsc.2022.16738",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Gender gap in STEM entrepreneurship: Effects of the Affordable Care Act reform",
-      "authors": "Jiayi Bao",
-      "journal": "Strategic Management Journal",
-      "year": 2024,
-      "url": "https://doi.org/10.1002/smj.3594",
       "utd": true,
       "ft": true
     },
