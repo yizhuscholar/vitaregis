@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-04T19:37:37.539429+00:00",
+  "updated": "2026-12-05T19:07:28.350933+00:00",
   "items": [
+    {
+      "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+      "url": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
+      "date": "2026-12-04",
+      "source": "Healthcare Dive",
+      "summary": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don’t know Medicare launched a pilot this summer expanding affordable access.",
+      "tags": [
+        "pol"
+      ]
+    },
     {
       "title": "Role of Zero-Trust Architectures, Identity Management, and Access Controls in Modern Healthcare Security Strategies",
       "url": "https://www.healthcareittoday.com/2026/12/04/role-of-zero-trust-architectures-identity-management-and-access-controls-in-modern-healthcare-security-strategies/",
@@ -46,9 +56,19 @@
       "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
       "date": "2026-12-04",
       "source": "Healthcare Dive",
-      "summary": "OpenEvidence is looking to set its AI-enabled clinical decision support platform apart in a highly competitive market by offering free systemwide deployments and electronic health record integrations.",
+      "summary": "OpenEvidence’s move to offer free systemwide deployments of its AI-enabled clinical decision support platform could set it apart in a highly competitive market.",
       "tags": [
         "ai"
+      ]
+    },
+    {
+      "title": "Sutter Health eyes deal to add two-hospital Southern California system",
+      "url": "https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/",
+      "date": "2026-12-04",
+      "source": "Healthcare Dive",
+      "summary": "The affiliation is Sutter Health’s second major partnership push of the year. It would add two hospitals and dozens of outpatient sites in Southern California to Sutter’s network.",
+      "tags": [
+        "biz"
       ]
     },
     {
@@ -100,6 +120,16 @@
       "tags": [
         "ai",
         "biz"
+      ]
+    },
+    {
+      "title": "Humana, Ochsner partner on AI prior authorization pilot",
+      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+      "date": "2026-12-04",
+      "source": "Healthcare Dive",
+      "summary": "The pilot uses artificial intelligence to largely automate the preapproval request process. Humana is already talking with other systems interested in the tech.",
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -164,16 +194,6 @@
       ]
     },
     {
-      "title": "Morning Headlines 12/4/26",
-      "url": "https://histalk2.com/2026/12/03/morning-headlines-12-4-26/",
-      "date": "2026-12-03",
-      "source": "HIStalk",
-      "summary": "Flo Health Acquires Elektra Health as the Company Expands into Telemedicine Flo Health acquires Elektra Health, enabling it to offer menopause-focused virtual care services within its women’s healthcare app.…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
       "title": "Google deepens clinical AI push with new open model for developers",
       "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
       "date": "2026-12-03",
@@ -181,16 +201,6 @@
       "summary": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools.",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "Period, pregnancy tracker Flo Health pushes into telehealth with Elektra acquisition",
-      "url": "https://www.healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
-      "date": "2026-12-03",
-      "source": "Healthcare Dive",
-      "summary": "An acquisition and new partnership will allow the women’s health tracking app to give users access to menopause care and female-focused primary care through telehealth.",
-      "tags": [
-        "biz"
       ]
     },
     {
@@ -242,17 +252,6 @@
       "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "CHAI’s CEO on how state AI sandboxes could fill the evidence gap",
-      "url": "https://www.healthcaredive.com/news/chais-ceo-on-how-state-ai-sandboxes-could-fill-the-evidence-gap/876124/",
-      "date": "2026-12-02",
-      "source": "Healthcare Dive",
-      "summary": "States are racing ahead with sandboxes to test healthcare AI as federal regulation stalls. But the Coalition for Health AI’s Brian Anderson says the industry's biggest obstacle isn't policy, it's proof that these tools…",
-      "tags": [
-        "ai",
-        "pol"
       ]
     }
   ]
