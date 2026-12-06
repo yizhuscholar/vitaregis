@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-05T19:07:28.350933+00:00",
+  "updated": "2026-12-06T19:04:20.944968+00:00",
   "items": [
+    {
+      "title": "Bonus Features – December 6, 2026 – 75% of PCPs say AI is necessary for financial and operational stability, two-thirds of healthcare orgs lack a completed board-level AI policy, plus 27 other stories",
+      "url": "https://www.healthcareittoday.com/2026/12/06/bonus-features-december-6-2026-75-of-pcps-say-ai-is-necessary-for-financial-and-operational-stability-two-thirds-of-healthcare-orgs-lack-a-completed-board-level-ai-policy-plus-2/",
+      "date": "2026-12-06",
+      "source": "Healthcare IT Today",
+      "summary": "Welcome to the weekly edition of Healthcare IT Today Bonus Features. This article will be a weekly roundup of interesting stories, product announcements, new hires, partnerships, research studies, awards, sales, and…",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Monday Morning Update 12/7/26",
+      "url": "https://histalk2.com/2026/12/06/monday-morning-update-12-7-26/",
+      "date": "2026-12-06",
+      "source": "HIStalk",
+      "summary": "Top News Women’s health app maker Flo Health acquires Elektra Health on undisclosed terms and plans to offer virtual menopause care through its app in early 2027. Flo is also partnering with Hello Alpha to ...",
+      "tags": [
+        "biz"
+      ]
+    },
     {
       "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
       "url": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
@@ -230,26 +251,6 @@
       "date": "2026-12-03",
       "source": "Healthcare Dive",
       "summary": "The cancer center is scaling an AI voice agent to all eight of its North Carolina locations, after a pilot cut the share of calls routed directly to triage nurses by nearly two-thirds.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "When Should Healthcare AI Be Trusted to Act? The Case for “Bounded AI”",
-      "url": "https://www.healthcareittoday.com/2026/12/03/when-should-healthcare-ai-be-trusted-to-act-the-case-for-bounded-ai/",
-      "date": "2026-12-03",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Nakul Singh, IEEE Senior Member, and Senior Vice President, AI Solutions Engineering & Delivery at HiLabs Most conversations about AI in healthcare still revolve around one question:…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Healthcare AI News 12/2/26",
-      "url": "https://histalk2.com/2026/12/02/healthcare-ai-news-12-2-26/",
-      "date": "2026-12-02",
-      "source": "HIStalk",
-      "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
       "tags": [
         "ai"
       ]
