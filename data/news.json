@@ -1,6 +1,108 @@
 {
-  "updated": "2026-12-06T19:04:20.944968+00:00",
+  "updated": "2026-12-08T00:21:12.179844+00:00",
   "items": [
+    {
+      "title": "Morning Headlines 12/8/26",
+      "url": "https://histalk2.com/2026/12/07/morning-headlines-12-8-26/",
+      "date": "2026-12-07",
+      "source": "HIStalk",
+      "summary": "Better Together: HealthNet Consulting Joins Pixel Health Health IT consulting and managed services firm Pixel Health acquires HealthNet Systems Consulting. Cotiviti Becomes Structure Health, Introducing a New Category…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Should We Slow Down the Adoption of AI to Better Assess and Govern Its Risk?",
+      "url": "https://www.healthcareittoday.com/2026/12/07/should-we-slow-down-the-adoption-of-ai-to-better-assess-and-govern-its-risk/",
+      "date": "2026-12-07",
+      "source": "Healthcare IT Today",
+      "summary": "This is one of the tough issues addressed by Carter Groome, CEO of First Health Advisory when we sat down with him at CHIME Fall Forum. He points out that AI is in widespread use everywhere, including health care, just…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "How AI is Changing the Patient Experience – Healthcare IT Today Podcast Episode 206",
+      "url": "https://www.healthcareittoday.com/2026/12/07/how-ai-is-changing-the-patient-experience-healthcare-it-today-podcast-episode-206/",
+      "date": "2026-12-07",
+      "source": "Healthcare IT Today",
+      "summary": "For the 206th episode of the Healthcare IT Today Podcast, sponsored by Rhapsody, I am joined by a special guest host – our very own Brittany Quemby to talk about how AI is changing the patient experience! We kick this…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Hospitals lose bid to stop HHS’ 340B rebate model launch",
+      "url": "https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/",
+      "date": "2026-12-07",
+      "source": "Healthcare Dive",
+      "summary": "A federal judge said the 340B rebate model can launch on Jan. 1, as hospitals are unlikely to win their case to stop it. The AHA plans to appeal and push for emergency relief.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Anthropic Acquires Mithril Medicine | Ellipsis Health Acquires Kouper Health",
+      "url": "https://www.healthcareittoday.com/2026/12/07/anthropic-acquires-mithril-medicine-ellipsis-health-acquires-kouper-health/",
+      "date": "2026-12-07",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Anthropic Acquires Drug Discovery Platform Mithril Medicine The acquisition…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "States are writing their own playbook as federal health AI rules remain murky",
+      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "date": "2026-12-07",
+      "source": "Healthcare Dive",
+      "summary": "Regulatory differences across states are on full display as they each set their own parameters around AI use for chatbot disclosures, ambient scribes and mental health.",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Readers Write: AI Can’t Fix What Hospitals Can’t See",
+      "url": "https://histalk2.com/2026/12/07/readers-write-ai-cant-fix-what-hospitals-cant-see/",
+      "date": "2026-12-07",
+      "source": "HIStalk",
+      "summary": "AI Can’t Fix What Hospitals Can’t See By Sheila Minton Sheila Minton is chief product officer of Sonitor. Healthcare is contemplating a new strategy. Take decades of collected data, apply artificial intelligence, and…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+      "date": "2026-12-07",
+      "source": "STAT",
+      "summary": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+      "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+      "date": "2026-12-07",
+      "source": "STAT",
+      "summary": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Morning Headlines 12/7/26",
+      "url": "https://histalk2.com/2026/12/06/morning-headlines-12-7-26/",
+      "date": "2026-12-07",
+      "source": "HIStalk",
+      "summary": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model White-label telehealth and virtual care company Fabric acquires virtual primary care practice PlushCare. Attackers batter open source…",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
     {
       "title": "Bonus Features – December 6, 2026 – 75% of PCPs say AI is necessary for financial and operational stability, two-thirds of healthcare orgs lack a completed board-level AI policy, plus 27 other stories",
       "url": "https://www.healthcareittoday.com/2026/12/06/bonus-features-december-6-2026-75-of-pcps-say-ai-is-necessary-for-financial-and-operational-stability-two-thirds-of-healthcare-orgs-lack-a-completed-board-level-ai-policy-plus-2/",
@@ -10,16 +112,6 @@
       "tags": [
         "ai",
         "pol"
-      ]
-    },
-    {
-      "title": "Monday Morning Update 12/7/26",
-      "url": "https://histalk2.com/2026/12/06/monday-morning-update-12-7-26/",
-      "date": "2026-12-06",
-      "source": "HIStalk",
-      "summary": "Top News Women’s health app maker Flo Health acquires Elektra Health on undisclosed terms and plans to offer virtual menopause care through its app in early 2027. Flo is also partnering with Hello Alpha to ...",
-      "tags": [
-        "biz"
       ]
     },
     {
@@ -133,17 +225,6 @@
       ]
     },
     {
-      "title": "Baba Raises $40 Million Series A | Sunlight AI Launches With $17.4M in Funding | Siggy Raises $6M",
-      "url": "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/",
-      "date": "2026-12-04",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Applied AI Company Baba Raises $40 Million Series A to Improve the…",
-      "tags": [
-        "ai",
-        "biz"
-      ]
-    },
-    {
       "title": "Humana, Ochsner partner on AI prior authorization pilot",
       "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
       "date": "2026-12-04",
@@ -161,98 +242,6 @@
       "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
       "tags": [
         "pol"
-      ]
-    },
-    {
-      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
-      "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
-      "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-      "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
-      "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Google deepens clinical AI push with new open model for developers",
-      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
-      "date": "2026-12-03",
-      "source": "Healthcare Dive",
-      "summary": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Hospital use of generative AI explodes, data show",
-      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
-      "date": "2026-12-03",
-      "source": "STAT",
-      "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
-      "title": "Healthcare AI Can Do More Than Paperwork",
-      "url": "https://www.healthcareittoday.com/2026/12/03/healthcare-ai-can-do-more-than-paperwork/",
-      "date": "2026-12-03",
-      "source": "Healthcare IT Today",
-      "summary": "Healthcare AI is rapidly advancing for ambient listening and billing. Donnie Pollard, Field CTO in charge of health care at SHI International, explains in our recent interview at the SHI Summit how AI reduces paperwork…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
-      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
-      "date": "2026-12-03",
-      "source": "Healthcare Dive",
-      "summary": "The cancer center is scaling an AI voice agent to all eight of its North Carolina locations, after a pilot cut the share of calls routed directly to triage nurses by nearly two-thirds.",
-      "tags": [
-        "ai"
       ]
     }
   ]
