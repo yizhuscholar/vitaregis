@@ -1,6 +1,108 @@
 {
-  "updated": "2026-12-08T00:21:12.179844+00:00",
+  "updated": "2026-12-08T22:14:06.396624+00:00",
   "items": [
+    {
+      "title": "News 12/9/26",
+      "url": "https://histalk2.com/2026/12/08/news-12-9-26/",
+      "date": "2026-12-08",
+      "source": "HIStalk",
+      "summary": "Top News White-label telehealth and virtual care company Fabric acquires PlushCare, a virtual primary care practice that has served over 1 million patients through its app. PlushCare President and Chief Medical Officer…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
+      "url": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
+      "date": "2026-12-08",
+      "source": "STAT",
+      "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
+      "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
+      "date": "2026-12-08",
+      "source": "STAT",
+      "summary": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Better Data and Specialty Expertise Transform Revenue Cycle Performance",
+      "url": "https://www.healthcareittoday.com/2026/12/08/better-data-and-specialty-expertise-transform-revenue-cycle-performance/",
+      "date": "2026-12-08",
+      "source": "Healthcare IT Today",
+      "summary": "Revenue cycle challenges can become especially difficult as specialty practices grow. Metropolis Dermatology was adding locations and providers, but its increasing patient volume and charges weren’t translating into the…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Nonprofit hospitals’ stable margins to fade by 2028: Fitch",
+      "url": "https://www.healthcaredive.com/news/nonprofit-hospitals-stable-margins-to-fade-by-2028-fitch/876691/",
+      "date": "2026-12-08",
+      "source": "Healthcare Dive",
+      "summary": "Strong balance sheets are helping nonprofit hospitals absorb financial volatility through next year, but upcoming Medicaid and reimbursement cuts threaten to erode those gains, the credit rating agency says.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Goodtime Family Care Is Using AI to Improve Patient and Provider Experiences",
+      "url": "https://www.healthcareittoday.com/2026/12/08/goodtime-family-care-is-using-ai-to-improve-patient-and-provider-experiences/",
+      "date": "2026-12-08",
+      "source": "Healthcare IT Today",
+      "summary": "Goodtime Family Care has been using technology to improve its operations for years, and AI is the latest example of that commitment. In our recent interview at the eClinicalWorks National Conference, Joseph Osuagwu, MD,…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Cytokinetics expands reach of heart drug with international marketing pact",
+      "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
+      "date": "2026-12-08",
+      "source": "STAT",
+      "summary": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
+      "url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
+      "date": "2026-12-08",
+      "source": "STAT",
+      "summary": "In this edition of STAT's Health Tech: How Hawai’i becoming a hotspot for telehealth, big AI labs funding behavioral science research, and more.",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
+    {
+      "title": "Five9 to Acquire Level AI | Oura to Acquire Counsel Health",
+      "url": "https://www.healthcareittoday.com/2026/12/08/five9-to-acquire-level-ai-oura-to-acquire-counsel-health/",
+      "date": "2026-12-08",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Five9 to Acquire Level AI, Advancing AI-Powered CX Platform Expands AI…",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
+    {
+      "title": "AMA, AAMC up in arms over new accreditation rule",
+      "url": "https://www.healthcaredive.com/news/ama-aamc-up-in-arms-over-new-accreditation-rule/876317/",
+      "date": "2026-12-08",
+      "source": "Healthcare Dive",
+      "summary": "A new rule that seeks to separate organizations accrediting medical degree programs from professional societies, among other provisions, is raising questions. One is whether the education department has the legal power…",
+      "tags": [
+        "pol"
+      ]
+    },
     {
       "title": "Morning Headlines 12/8/26",
       "url": "https://histalk2.com/2026/12/07/morning-headlines-12-8-26/",
@@ -73,37 +175,6 @@
       ]
     },
     {
-      "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-      "date": "2026-12-07",
-      "source": "STAT",
-      "summary": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
-      "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
-      "date": "2026-12-07",
-      "source": "STAT",
-      "summary": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/7/26",
-      "url": "https://histalk2.com/2026/12/06/morning-headlines-12-7-26/",
-      "date": "2026-12-07",
-      "source": "HIStalk",
-      "summary": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model White-label telehealth and virtual care company Fabric acquires virtual primary care practice PlushCare. Attackers batter open source…",
-      "tags": [
-        "ai",
-        "biz"
-      ]
-    },
-    {
       "title": "Bonus Features – December 6, 2026 – 75% of PCPs say AI is necessary for financial and operational stability, two-thirds of healthcare orgs lack a completed board-level AI policy, plus 27 other stories",
       "url": "https://www.healthcareittoday.com/2026/12/06/bonus-features-december-6-2026-75-of-pcps-say-ai-is-necessary-for-financial-and-operational-stability-two-thirds-of-healthcare-orgs-lack-a-completed-board-level-ai-policy-plus-2/",
       "date": "2026-12-06",
@@ -125,46 +196,6 @@
       ]
     },
     {
-      "title": "Role of Zero-Trust Architectures, Identity Management, and Access Controls in Modern Healthcare Security Strategies",
-      "url": "https://www.healthcareittoday.com/2026/12/04/role-of-zero-trust-architectures-identity-management-and-access-controls-in-modern-healthcare-security-strategies/",
-      "date": "2026-12-04",
-      "source": "Healthcare IT Today",
-      "summary": "There are many, many factors and options to consider when it comes to the privacy and security of your organization. So many, in fact, that it can be very easy to get choice paralysis and not know where to start. To…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: FDA approves first drug for CNS lymphoma",
-      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Early Adopter Results from Novare Take Center Stage at Greenway ENGAGE26",
-      "url": "https://www.healthcareittoday.com/2026/12/04/early-adopter-results-from-novare-take-center-stage-at-greenway-engage26/",
-      "date": "2026-12-04",
-      "source": "Healthcare IT Today",
-      "summary": "At Greenway Health’s ENGAGE26, early adopters of the company's new AI-by-design Novare platform shared how \"plug and play\" ambient documentation and automated order prep are finally flipping the script of health…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "title": "OpenEvidence rolls out free EHR integration for US hospitals",
       "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
       "date": "2026-12-04",
@@ -172,76 +203,6 @@
       "summary": "OpenEvidence’s move to offer free systemwide deployments of its AI-enabled clinical decision support platform could set it apart in a highly competitive market.",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "Sutter Health eyes deal to add two-hospital Southern California system",
-      "url": "https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/",
-      "date": "2026-12-04",
-      "source": "Healthcare Dive",
-      "summary": "The affiliation is Sutter Health’s second major partnership push of the year. It would add two hospitals and dozens of outpatient sites in Southern California to Sutter’s network.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Repealing Big Beautiful Bill’s healthcare provisions would cost $2T, conservative think tank warns",
-      "url": "https://www.healthcaredive.com/news/repealing-big-beautiful-bills-healthcare-provisions-would-cost-2t-conser/876418/",
-      "date": "2026-12-04",
-      "source": "Healthcare Dive",
-      "summary": "Democrats want to undo the reconciliation law's healthcare provisions. But the Paragon Health Institute says a repeal would balloon federal spending, hike up premiums and benefit powerful hospitals and insurers.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "AI Governance Doesn’t End at Go-Live: The Evidence Health Systems Should Keep",
-      "url": "https://www.healthcareittoday.com/2026/12/04/ai-governance-doesnt-end-at-go-live-the-evidence-health-systems-should-keep/",
-      "date": "2026-12-04",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Paras Kharwal, Founder and CEO at Accredify Global Most health systems now have some form of AI governance committee. It reviews vendors, approves use cases, signs off on a risk…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Gearing up for the first FDA-approved psychedelics",
-      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Humana, Ochsner partner on AI prior authorization pilot",
-      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
-      "date": "2026-12-04",
-      "source": "Healthcare Dive",
-      "summary": "The pilot uses artificial intelligence to largely automate the preapproval request process. Humana is already talking with other systems interested in the tech.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "New NIH proposal would get research in public much earlier",
-      "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-      "date": "2026-12-04",
-      "source": "STAT",
-      "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
-      "tags": [
-        "pol"
       ]
     }
   ]
