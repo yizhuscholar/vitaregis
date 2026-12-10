@@ -1,6 +1,203 @@
 {
-  "updated": "2026-12-08T22:14:06.396624+00:00",
+  "updated": "2026-12-10T01:18:54.652062+00:00",
   "items": [
+    {
+      "title": "Healthcare AI News 12/9/26",
+      "url": "https://histalk2.com/2026/12/09/healthcare-ai-news-12-9-26/",
+      "date": "2026-12-09",
+      "source": "HIStalk",
+      "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+      "url": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+      "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "Federal and state officials acknowledged the confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Senate releases year-end health package",
+      "url": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863/",
+      "date": "2026-12-09",
+      "source": "Healthcare Dive",
+      "summary": "The Senate’s legislation is significantly more fleshed out than the bare-bones bill passed by the House Wednesday afternoon, including price transparency, prior authorization and PBM reform.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+      "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Ensuring Compliance with Evolving Regulatory and Privacy Frameworks while Maintaining Operational Efficiency",
+      "url": "https://www.healthcareittoday.com/2026/12/09/ensuring-compliance-with-evolving-regulatory-and-privacy-frameworks-while-maintaining-operational-efficiency/",
+      "date": "2026-12-09",
+      "source": "Healthcare IT Today",
+      "summary": "Most things in healthcare require a careful balance – sharing data and keeping data private, increasing patient access to their doctors and decreasing the workload on our doctors, and, the one we will be focusing on…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "How Experian Health is Automating RCM to Protect Margins from Medicaid Volatility",
+      "url": "https://www.healthcareittoday.com/2026/12/09/how-experian-health-is-automating-rcm-to-protect-margins-from-medicaid-volatility/",
+      "date": "2026-12-09",
+      "source": "Healthcare IT Today",
+      "summary": "The impending requirement to track work hours for Medicaid eligibility threatens to severely disrupt hospital revenue cycles. Organizations are suddenly facing a massive influx of data tracking just to prevent bad debt.…",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "R1’s Phare OS Gives Health Systems More Control Over AI-Powered Revenue Cycle Management",
+      "url": "https://www.healthcareittoday.com/2026/12/09/r1s-phare-os-gives-health-systems-more-control-over-ai-powered-revenue-cycle-management/",
+      "date": "2026-12-09",
+      "source": "Healthcare IT Today",
+      "summary": "Hospitals and health systems have accumulated a growing collection of technology tools to manage the revenue cycle. As AI adoption accelerates, that fragmentation risks getting worse, with individual solutions operating…",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
+    {
+      "title": "Doximity unveils prior authorization feature for AI scribing tool",
+      "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
+      "date": "2026-12-09",
+      "source": "Healthcare Dive",
+      "summary": "The feature will tell providers what details to add to clinical notes to align with insurers’ prior authorization policies, with the goal of streamlining the preapproval process.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: The case for slowing down health AI, and other takeaways from the Machine Learning for Health symposium",
+      "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "In this edition of AI Prognosis: Takeaways from the Machine Learning for Health symposium in Sydney, and other health AI news you need to know.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "It’s Time to Delegate to AI for a More Human Healthcare System",
+      "url": "https://www.healthcareittoday.com/2026/12/09/its-time-to-delegate-to-ai-for-a-more-human-healthcare-system/",
+      "date": "2026-12-09",
+      "source": "Healthcare IT Today",
+      "summary": "The following is a guest article by Ariel Capone, CEO of Health & Life Sciences AI Studio at Globant It has been a few years now, but we all remember the impact the pandemic had on people’s mental health. Far less has…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "House short-term funding bill light on healthcare",
+      "url": "https://www.healthcaredive.com/news/house-short-term-funding-bill-healthcare-provisions/876723/",
+      "date": "2026-12-09",
+      "source": "Healthcare Dive",
+      "summary": "Congress is scrambling to avoid a shutdown Friday night. House GOP leaders are hoping a slimmer package will help them beat the clock, though it leaves many healthcare policies on the cutting room floor.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "A legal challenge to a Tennessee law that prohibits companies that ‌own PBMs and issue health insurance from operating pharmacies can continue, a judge ruled",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+      "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "The FDA is ramping up regulation of AI. Now it has its first deputy commissioner of technology to oversee those efforts.",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+      "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "“The tool that started as my guide became the toxic friend,” Josephine Mora writes.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
+      "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+      "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
+      "date": "2026-12-09",
+      "source": "STAT",
+      "summary": "NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Morning Headlines 12/9/26",
+      "url": "https://histalk2.com/2026/12/08/morning-headlines-12-9-26/",
+      "date": "2026-12-08",
+      "source": "HIStalk",
+      "summary": "Opmed Secures $30M to Bring AI-⁠Powered Execution to Healthcare Operations AI-powered hospital operations software vendor Opmed AI raises $30 million in Series B funding, bringing its total funding to $45 million.…",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
+      "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
+      "date": "2026-12-08",
+      "source": "STAT",
+      "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
     {
       "title": "News 12/9/26",
       "url": "https://histalk2.com/2026/12/08/news-12-9-26/",
@@ -22,16 +219,6 @@
       ]
     },
     {
-      "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
-      "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
-      "date": "2026-12-08",
-      "source": "STAT",
-      "summary": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "Better Data and Specialty Expertise Transform Revenue Cycle Performance",
       "url": "https://www.healthcareittoday.com/2026/12/08/better-data-and-specialty-expertise-transform-revenue-cycle-performance/",
       "date": "2026-12-08",
@@ -42,16 +229,6 @@
       ]
     },
     {
-      "title": "Nonprofit hospitals’ stable margins to fade by 2028: Fitch",
-      "url": "https://www.healthcaredive.com/news/nonprofit-hospitals-stable-margins-to-fade-by-2028-fitch/876691/",
-      "date": "2026-12-08",
-      "source": "Healthcare Dive",
-      "summary": "Strong balance sheets are helping nonprofit hospitals absorb financial volatility through next year, but upcoming Medicaid and reimbursement cuts threaten to erode those gains, the credit rating agency says.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "Goodtime Family Care Is Using AI to Improve Patient and Provider Experiences",
       "url": "https://www.healthcareittoday.com/2026/12/08/goodtime-family-care-is-using-ai-to-improve-patient-and-provider-experiences/",
       "date": "2026-12-08",
@@ -59,27 +236,6 @@
       "summary": "Goodtime Family Care has been using technology to improve its operations for years, and AI is the latest example of that commitment. In our recent interview at the eClinicalWorks National Conference, Joseph Osuagwu, MD,…",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Cytokinetics expands reach of heart drug with international marketing pact",
-      "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
-      "date": "2026-12-08",
-      "source": "STAT",
-      "summary": "Cytokinetics announced a new partnership with Medison aimed at expanding sales of its heart drug Myqorzo beyond the U.S., Europe, China, and Japan.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
-      "url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
-      "date": "2026-12-08",
-      "source": "STAT",
-      "summary": "In this edition of STAT's Health Tech: How Hawai’i becoming a hotspot for telehealth, big AI labs funding behavioral science research, and more.",
-      "tags": [
-        "ai",
-        "biz"
       ]
     },
     {
@@ -94,113 +250,11 @@
       ]
     },
     {
-      "title": "AMA, AAMC up in arms over new accreditation rule",
-      "url": "https://www.healthcaredive.com/news/ama-aamc-up-in-arms-over-new-accreditation-rule/876317/",
-      "date": "2026-12-08",
-      "source": "Healthcare Dive",
-      "summary": "A new rule that seeks to separate organizations accrediting medical degree programs from professional societies, among other provisions, is raising questions. One is whether the education department has the legal power…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/8/26",
-      "url": "https://histalk2.com/2026/12/07/morning-headlines-12-8-26/",
-      "date": "2026-12-07",
-      "source": "HIStalk",
-      "summary": "Better Together: HealthNet Consulting Joins Pixel Health Health IT consulting and managed services firm Pixel Health acquires HealthNet Systems Consulting. Cotiviti Becomes Structure Health, Introducing a New Category…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
       "title": "Should We Slow Down the Adoption of AI to Better Assess and Govern Its Risk?",
       "url": "https://www.healthcareittoday.com/2026/12/07/should-we-slow-down-the-adoption-of-ai-to-better-assess-and-govern-its-risk/",
       "date": "2026-12-07",
       "source": "Healthcare IT Today",
       "summary": "This is one of the tough issues addressed by Carter Groome, CEO of First Health Advisory when we sat down with him at CHIME Fall Forum. He points out that AI is in widespread use everywhere, including health care, just…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "How AI is Changing the Patient Experience – Healthcare IT Today Podcast Episode 206",
-      "url": "https://www.healthcareittoday.com/2026/12/07/how-ai-is-changing-the-patient-experience-healthcare-it-today-podcast-episode-206/",
-      "date": "2026-12-07",
-      "source": "Healthcare IT Today",
-      "summary": "For the 206th episode of the Healthcare IT Today Podcast, sponsored by Rhapsody, I am joined by a special guest host – our very own Brittany Quemby to talk about how AI is changing the patient experience! We kick this…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Hospitals lose bid to stop HHS’ 340B rebate model launch",
-      "url": "https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/",
-      "date": "2026-12-07",
-      "source": "Healthcare Dive",
-      "summary": "A federal judge said the 340B rebate model can launch on Jan. 1, as hospitals are unlikely to win their case to stop it. The AHA plans to appeal and push for emergency relief.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Anthropic Acquires Mithril Medicine | Ellipsis Health Acquires Kouper Health",
-      "url": "https://www.healthcareittoday.com/2026/12/07/anthropic-acquires-mithril-medicine-ellipsis-health-acquires-kouper-health/",
-      "date": "2026-12-07",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Anthropic Acquires Drug Discovery Platform Mithril Medicine The acquisition…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "States are writing their own playbook as federal health AI rules remain murky",
-      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
-      "date": "2026-12-07",
-      "source": "Healthcare Dive",
-      "summary": "Regulatory differences across states are on full display as they each set their own parameters around AI use for chatbot disclosures, ambient scribes and mental health.",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
-      "title": "Readers Write: AI Can’t Fix What Hospitals Can’t See",
-      "url": "https://histalk2.com/2026/12/07/readers-write-ai-cant-fix-what-hospitals-cant-see/",
-      "date": "2026-12-07",
-      "source": "HIStalk",
-      "summary": "AI Can’t Fix What Hospitals Can’t See By Sheila Minton Sheila Minton is chief product officer of Sonitor. Healthcare is contemplating a new strategy. Take decades of collected data, apply artificial intelligence, and…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Bonus Features – December 6, 2026 – 75% of PCPs say AI is necessary for financial and operational stability, two-thirds of healthcare orgs lack a completed board-level AI policy, plus 27 other stories",
-      "url": "https://www.healthcareittoday.com/2026/12/06/bonus-features-december-6-2026-75-of-pcps-say-ai-is-necessary-for-financial-and-operational-stability-two-thirds-of-healthcare-orgs-lack-a-completed-board-level-ai-policy-plus-2/",
-      "date": "2026-12-06",
-      "source": "Healthcare IT Today",
-      "summary": "Welcome to the weekly edition of Healthcare IT Today Bonus Features. This article will be a weekly roundup of interesting stories, product announcements, new hires, partnerships, research studies, awards, sales, and…",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
-      "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-      "url": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
-      "date": "2026-12-04",
-      "source": "Healthcare Dive",
-      "summary": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don’t know Medicare launched a pilot this summer expanding affordable access.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "OpenEvidence rolls out free EHR integration for US hospitals",
-      "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
-      "date": "2026-12-04",
-      "source": "Healthcare Dive",
-      "summary": "OpenEvidence’s move to offer free systemwide deployments of its AI-enabled clinical decision support platform could set it apart in a highly competitive market.",
       "tags": [
         "ai"
       ]
