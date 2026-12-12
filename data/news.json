@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-11T04:11:43.265750+00:00",
+  "updated": "2026-12-12T03:58:51.333991+00:00",
   "items": [
+    {
+      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+      "date": "2026-12-12",
+      "source": "STAT",
+      "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "CDC measles death tally now matches what’s been reported by states",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "date": "2026-12-11",
+      "source": "STAT",
+      "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
+      "url": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
+      "date": "2026-12-11",
+      "source": "Healthcare Dive",
+      "summary": "Enrollment in Medicaid is projected to fall next year even as spending continues to grow, leaving states “almost certain” they will face a budget shortfall, according to the report.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Regulatory Strategy Starts Before the Trial – Life Sciences Today Podcast Episode 90",
+      "url": "https://www.healthcareittoday.com/2026/12/11/regulatory-strategy-starts-before-the-trial-life-sciences-today-podcast-episode-90/",
+      "date": "2026-12-11",
+      "source": "Healthcare IT Today",
+      "summary": "We’re excited to be back for another episode of the Life Sciences Today Podcast by Healthcare IT Today. My guest today is Arati Bhosale, Chief FDA & Regulatory Strategy Officer at SerenaGroup. How do you design clinical…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Your AI Agent Needs Its Own Badge: Identity and Execution Controls for Healthcare AI Agents",
+      "url": "https://www.healthcareittoday.com/2026/12/11/your-ai-agent-needs-its-own-badge-identity-and-execution-controls-for-healthcare-ai-agents/",
+      "date": "2026-12-11",
+      "source": "Healthcare IT Today",
+      "summary": "The following is a guest article by Akshita Poonia and Yadvender Singh The New Colleague with a Master Key Every nurse, physician and billing specialist has a badge that opens some doors and logs every swipe to a name,…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
+      "date": "2026-12-11",
+      "source": "STAT",
+      "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Akara Raises $5.5M | CareLumi Closes Oversubscribed $2.5M Pre-Seed Round",
+      "url": "https://www.healthcareittoday.com/2026/12/11/akara-raises-5-5m-carelumi-closes-oversubscribed-2-5m-pre-seed-round/",
+      "date": "2026-12-11",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Akara Raises $5.5M to Bring Privacy-Focused AI and Robotics to…",
+      "tags": [
+        "ai",
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "date": "2026-12-11",
+      "source": "STAT",
+      "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "CMS delays consequential rule on trans youth care",
+      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+      "date": "2026-12-11",
+      "source": "STAT",
+      "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
+      "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/",
+      "date": "2026-12-11",
+      "source": "Healthcare Dive",
+      "summary": "Users can connect their lab results to ChatGPT to inform conversations with the AI model.",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "Morning Headlines 12/11/26",
       "url": "https://histalk2.com/2026/12/10/morning-headlines-12-11-26/",
@@ -34,6 +137,17 @@
       ]
     },
     {
+      "title": "Humana issues rosy earnings outlook despite Medicare Advantage risks",
+      "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/",
+      "date": "2026-12-10",
+      "source": "Healthcare Dive",
+      "summary": "During an investor day Thursday, Humana sketched its path towards profit growth in 2027, 2028 and beyond, fresh off of member growth in open enrollment. CMS proposals could throw a wrench in the works.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
       "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
       "url": "https://www.healthcaredive.com/news/ftc-to-allow-cencora-eyesouth-merger-with-carve-out/876976/",
       "date": "2026-12-10",
@@ -41,6 +155,16 @@
       "summary": "The FTC’s order prevents Cencora from buying EyeSouth’s retina practices in Houston and Miami — though it clears the way for the drug distributor to snap up hundreds of other locations across the U.S.",
       "tags": [
         "biz"
+      ]
+    },
+    {
+      "title": "Health systems look to ambulatory care, AI to fuel growth",
+      "url": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/",
+      "date": "2026-12-10",
+      "source": "Healthcare Dive",
+      "summary": "Hospital leaders see clinic expansion and deeper AI adoption as levers for expanding capacity and bolstering bottom lines, according to a new survey.",
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -54,17 +178,6 @@
       ]
     },
     {
-      "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-      "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
-      "date": "2026-12-10",
-      "source": "STAT",
-      "summary": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
       "title": "Charta Health Raises $55 Million Series B | Zus Health Raises $33 Million in Series B Funding",
       "url": "https://www.healthcareittoday.com/2026/12/10/charta-health-raises-55-million-series-b-zus-health-raises-33-million-in-series-b-funding/",
       "date": "2026-12-10",
@@ -72,16 +185,6 @@
       "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Charta Health Raises $55 Million Series B to Establish a Shared…",
       "tags": [
         "biz"
-      ]
-    },
-    {
-      "title": "How AI could reshape IVF treatments",
-      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
-      "date": "2026-12-10",
-      "source": "STAT",
-      "summary": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
-      "tags": [
-        "ai"
       ]
     },
     {
@@ -105,115 +208,11 @@
       ]
     },
     {
-      "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
-      "url": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
-      "date": "2026-12-09",
-      "source": "STAT",
-      "summary": "The Trump administration is urging the Supreme Court to review a prescription drug pricing transparency law in Oregon over concerns that it violates the First Amendment.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
-      "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
-      "date": "2026-12-09",
-      "source": "STAT",
-      "summary": "Federal and state officials acknowledged the confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
       "title": "Senate releases year-end health package",
       "url": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863/",
       "date": "2026-12-09",
       "source": "Healthcare Dive",
-      "summary": "The Senate’s legislation is significantly more fleshed out than the bare-bones bill passed by the House Wednesday afternoon, including price transparency, prior authorization and PBM reform.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
-      "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
-      "date": "2026-12-09",
-      "source": "STAT",
-      "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Ensuring Compliance with Evolving Regulatory and Privacy Frameworks while Maintaining Operational Efficiency",
-      "url": "https://www.healthcareittoday.com/2026/12/09/ensuring-compliance-with-evolving-regulatory-and-privacy-frameworks-while-maintaining-operational-efficiency/",
-      "date": "2026-12-09",
-      "source": "Healthcare IT Today",
-      "summary": "Most things in healthcare require a careful balance – sharing data and keeping data private, increasing patient access to their doctors and decreasing the workload on our doctors, and, the one we will be focusing on…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "How Experian Health is Automating RCM to Protect Margins from Medicaid Volatility",
-      "url": "https://www.healthcareittoday.com/2026/12/09/how-experian-health-is-automating-rcm-to-protect-margins-from-medicaid-volatility/",
-      "date": "2026-12-09",
-      "source": "Healthcare IT Today",
-      "summary": "The impending requirement to track work hours for Medicaid eligibility threatens to severely disrupt hospital revenue cycles. Organizations are suddenly facing a massive influx of data tracking just to prevent bad debt.…",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "R1’s Phare OS Gives Health Systems More Control Over AI-Powered Revenue Cycle Management",
-      "url": "https://www.healthcareittoday.com/2026/12/09/r1s-phare-os-gives-health-systems-more-control-over-ai-powered-revenue-cycle-management/",
-      "date": "2026-12-09",
-      "source": "Healthcare IT Today",
-      "summary": "Hospitals and health systems have accumulated a growing collection of technology tools to manage the revenue cycle. As AI adoption accelerates, that fragmentation risks getting worse, with individual solutions operating…",
-      "tags": [
-        "ai",
-        "biz"
-      ]
-    },
-    {
-      "title": "Doximity unveils prior authorization feature for AI scribing tool",
-      "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
-      "date": "2026-12-09",
-      "source": "Healthcare Dive",
-      "summary": "The feature will tell providers what details to add to clinical notes to align with insurers’ prior authorization policies, with the goal of streamlining the preapproval process.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "It’s Time to Delegate to AI for a More Human Healthcare System",
-      "url": "https://www.healthcareittoday.com/2026/12/09/its-time-to-delegate-to-ai-for-a-more-human-healthcare-system/",
-      "date": "2026-12-09",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Ariel Capone, CEO of Health & Life Sciences AI Studio at Globant It has been a few years now, but we all remember the impact the pandemic had on people’s mental health. Far less has…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "House short-term funding bill light on healthcare",
-      "url": "https://www.healthcaredive.com/news/house-short-term-funding-bill-healthcare-provisions/876723/",
-      "date": "2026-12-09",
-      "source": "Healthcare Dive",
-      "summary": "Congress is scrambling to avoid a shutdown Friday night. House GOP leaders are hoping a slimmer package will help them beat the clock, though it leaves many healthcare policies on the cutting room floor.",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "Nonprofit hospitals’ stable margins to fade by 2028: Fitch",
-      "url": "https://www.healthcaredive.com/news/nonprofit-hospitals-stable-margins-to-fade-by-2028-fitch/876691/",
-      "date": "2026-12-08",
-      "source": "Healthcare Dive",
-      "summary": "Strong balance sheets are helping nonprofit hospitals absorb financial volatility through next year, but upcoming Medicaid and reimbursement cuts threaten to erode those gains, the credit rating agency says.",
+      "summary": "The Senate’s legislation, which is significantly more fleshed out than the bare-bones bill passed by the House Wednesday afternoon, includes price transparency, prior authorization and PBM reform.",
       "tags": [
         "pol"
       ]
