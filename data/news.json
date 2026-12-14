@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-13T02:35:47.804661+00:00",
+  "updated": "2026-12-14T02:21:38.661359+00:00",
   "items": [
+    {
+      "title": "Morning Headlines 12/14/26",
+      "url": "https://histalk2.com/2026/12/13/morning-headlines-12-14-26/",
+      "date": "2026-12-13",
+      "source": "HIStalk",
+      "summary": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe AI Kaiser Permanente nurses at 22 California locations will stage a two-day strike later this month over the company’s failure to meet ...",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+      "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+      "date": "2026-12-13",
+      "source": "STAT",
+      "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+      "tags": [
+        "biz"
+      ]
+    },
     {
       "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
       "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
@@ -141,7 +161,7 @@
       "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/",
       "date": "2026-12-10",
       "source": "Healthcare Dive",
-      "summary": "During an investor day Thursday, Humana sketched its path towards profit growth in 2027, 2028 and beyond, fresh off of member growth in open enrollment. CMS proposals could throw a wrench in the works.",
+      "summary": "During a Thursday investor day, Humana sketched its path towards profit growth in 2027 and beyond. CMS proposals could throw a wrench in the works.",
       "tags": [
         "biz",
         "pol"
@@ -173,26 +193,6 @@
       "date": "2026-12-10",
       "source": "Healthcare IT Today",
       "summary": "San Juan Regional Medical Center uses Oracle Health AI tools to accelerate patient throughput. Discover how removing administrative noise opens hospital beds faster and why rural IT leaders must demand true vendor…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/10/26",
-      "url": "https://histalk2.com/2026/12/09/morning-headlines-12-10-26/",
-      "date": "2026-12-10",
-      "source": "HIStalk",
-      "summary": "‘Cautiously optimistic’ Congress proposes $4.1 billion for VA EHRM — with a catch Congress allocates $4.1 billion for the VA’s EHR Modernization program in its proposed fiscal 2027 appropriations bill, provided certain…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Healthcare AI News 12/9/26",
-      "url": "https://histalk2.com/2026/12/09/healthcare-ai-news-12-9-26/",
-      "date": "2026-12-09",
-      "source": "HIStalk",
-      "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
       "tags": [
         "ai"
       ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:35:47.804661+00:00",
+  "updated": "2026-12-14T02:21:38.661359+00:00",
   "items": [
     {
       "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
@@ -124,15 +124,6 @@
       "journal": "Production and Operations Management",
       "year": 2026,
       "url": "https://doi.org/10.1177/10591478261510191",
-      "utd": false,
-      "ft": true
-    },
-    {
-      "title": "EXPRESS: Bridging the Gap: The Impact of Online Booking of Healthcare Appointments Service",
-      "authors": "Liuyi He, Jifeng Luo, Panpan Wang, Zhiyan Wu et al.",
-      "journal": "Production and Operations Management",
-      "year": 2026,
-      "url": "https://doi.org/10.1177/10591478261505549",
       "utd": false,
       "ft": true
     },
@@ -358,6 +349,15 @@
       "journal": "Marketing Science",
       "year": 2022,
       "url": "https://doi.org/10.1287/mksc.2021.1331",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "The dynamics of related diversification: Evidence from the health insurance industry following the Affordable Care Act",
+      "authors": "Yue Maggie Zhou, Weikun Yang, Sendil Ethiraj",
+      "journal": "Strategic Management Journal",
+      "year": 2022,
+      "url": "https://doi.org/10.1002/smj.3472",
       "utd": true,
       "ft": true
     }
