@@ -1,6 +1,147 @@
 {
-  "updated": "2026-12-14T02:21:38.661359+00:00",
+  "updated": "2026-12-15T08:20:31.395128+00:00",
   "items": [
+    {
+      "title": "Morning Headlines 12/15/26",
+      "url": "https://histalk2.com/2026/12/14/morning-headlines-12-15-26/",
+      "date": "2026-12-15",
+      "source": "HIStalk",
+      "summary": "Current Health Secures $17M Following Founder’s Buyback From Best Buy Home-based care company Current Health raises $17 million in its first funding round since founder and CEO Christopher McGhee bought it back from…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
+      "date": "2026-12-14",
+      "source": "STAT",
+      "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
+      "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
+      "date": "2026-12-14",
+      "source": "STAT",
+      "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: Lilly’s GLP-1 pill wins another FDA approval",
+      "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
+      "date": "2026-12-14",
+      "source": "STAT",
+      "summary": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "InterSystems and Epic Have Built a 40-Year Technology Partnership That Continues to Evolve",
+      "url": "https://www.healthcareittoday.com/2026/12/14/intersystems-and-epic-have-built-a-40-year-technology-partnership-that-continues-to-evolve/",
+      "date": "2026-12-14",
+      "source": "Healthcare IT Today",
+      "summary": "The relationship between Epic and InterSystems goes back approximately 40 years, and the technology supporting that partnership has continued to modernize for new generations of care. In our recent interview, Scott…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Oura closes acquisition of Counsel Health",
+      "url": "https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/",
+      "date": "2026-12-14",
+      "source": "Healthcare Dive",
+      "summary": "Oura bought the virtual primary care company for $625 million, hoping to turn health insights from its wearables into clinical decisions.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "MedPAC to recommend inflation-based doctor pay, 1% hospital boost for 2028",
+      "url": "https://www.healthcaredive.com/news/medpac-advances-doctor-hospital-pay-recommendations/877210/",
+      "date": "2026-12-14",
+      "source": "Healthcare Dive",
+      "summary": "The Medicare advisory group plans to put forward modest rate suggestions, though commissioners said they fear their framework for assessing payment adequacy isn’t keeping up with the rapidly evolving industry.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
+      "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
+      "date": "2026-12-14",
+      "source": "STAT",
+      "summary": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Readers Write: AI Scribes Are Moving the Documentation Burden Downstream",
+      "url": "https://histalk2.com/2026/12/14/readers-write-ai-scribes-are-moving-the-documentation-burden-downstream/",
+      "date": "2026-12-14",
+      "source": "HIStalk",
+      "summary": "AI Scribes Are Moving the Documentation Burden DownstreamBy David Lareau David Lareau is CEO of Medicomp Systems. In conversations with health system executives, physicians, and vendors, I keep hearing that ambient AI…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
+      "date": "2026-12-14",
+      "source": "STAT",
+      "summary": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Antidote Health Secures $200M at $1.2B Valuation | Fault Line Announces £2.3M Pre-Seed Round",
+      "url": "https://www.healthcareittoday.com/2026/12/14/antidote-health-secures-200m-at-1-2b-valuation-fault-line-announces-2-3m-pre-seed-round/",
+      "date": "2026-12-14",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Antidote Health Secures $200M at $1.2B Valuation to Scale…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Congress eyes standalone healthcare package after stopgap fizzle",
+      "url": "https://www.healthcaredive.com/news/congress-healthcare-package-stopgap-fizzle-year-end/877184/",
+      "date": "2026-12-14",
+      "source": "Healthcare Dive",
+      "summary": "On Saturday, President Donald Trump signed a bill funding the government through mid-March that had been stripped of most healthcare provisions. Lawmakers have less than a week to act if they want them passed.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "Scaling AI in patient communications without rebuilding security each time",
+      "url": "https://www.healthcaredive.com/spons/scaling-ai-in-patient-communications-without-rebuilding-security-each-time/876501/",
+      "date": "2026-12-14",
+      "source": "Healthcare Dive",
+      "summary": "Health systems want AI agents talking to patients. Rebuilding security for each one slows them down.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+      "date": "2026-12-14",
+      "source": "STAT",
+      "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "Morning Headlines 12/14/26",
       "url": "https://histalk2.com/2026/12/13/morning-headlines-12-14-26/",
@@ -19,27 +160,6 @@
       "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
       "tags": [
         "biz"
-      ]
-    },
-    {
-      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
-      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
-      "date": "2026-12-12",
-      "source": "STAT",
-      "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "CDC measles death tally now matches what’s been reported by states",
-      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-      "date": "2026-12-11",
-      "source": "STAT",
-      "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
-      "tags": [
-        "pol"
       ]
     },
     {
@@ -70,141 +190,6 @@
       "summary": "The following is a guest article by Akshita Poonia and Yadvender Singh The New Colleague with a Master Key Every nurse, physician and billing specialist has a badge that opens some doors and logs every swipe to a name,…",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
-      "date": "2026-12-11",
-      "source": "STAT",
-      "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Akara Raises $5.5M | CareLumi Closes Oversubscribed $2.5M Pre-Seed Round",
-      "url": "https://www.healthcareittoday.com/2026/12/11/akara-raises-5-5m-carelumi-closes-oversubscribed-2-5m-pre-seed-round/",
-      "date": "2026-12-11",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Akara Raises $5.5M to Bring Privacy-Focused AI and Robotics to…",
-      "tags": [
-        "ai",
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-      "date": "2026-12-11",
-      "source": "STAT",
-      "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "CMS delays consequential rule on trans youth care",
-      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
-      "date": "2026-12-11",
-      "source": "STAT",
-      "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
-      "url": "https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/",
-      "date": "2026-12-11",
-      "source": "Healthcare Dive",
-      "summary": "Users can connect their lab results to ChatGPT to inform conversations with the AI model.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/11/26",
-      "url": "https://histalk2.com/2026/12/10/morning-headlines-12-11-26/",
-      "date": "2026-12-11",
-      "source": "HIStalk",
-      "summary": "Ascertain Announces $24 Million Investment to Scale Agentic AI Platform and Expand Commercial Deployments Ascertain raises $24 million to expand its agentic AI platform, which automates prior authorization, eligibility…",
-      "tags": [
-        "ai",
-        "biz"
-      ]
-    },
-    {
-      "title": "News 12/11/26",
-      "url": "https://histalk2.com/2026/12/10/news-12-11-26/",
-      "date": "2026-12-10",
-      "source": "HIStalk",
-      "summary": "Top News Congress passes a spending bill that includes $4.1 billion in FY2027 funding for the VA’s EHR modernization program. The bill would hold back 25% until July 1, 2027 contingent on the VA submitting a ...",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-      "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-      "date": "2026-12-10",
-      "source": "STAT",
-      "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Humana issues rosy earnings outlook despite Medicare Advantage risks",
-      "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/",
-      "date": "2026-12-10",
-      "source": "Healthcare Dive",
-      "summary": "During a Thursday investor day, Humana sketched its path towards profit growth in 2027 and beyond. CMS proposals could throw a wrench in the works.",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
-      "url": "https://www.healthcaredive.com/news/ftc-to-allow-cencora-eyesouth-merger-with-carve-out/876976/",
-      "date": "2026-12-10",
-      "source": "Healthcare Dive",
-      "summary": "The FTC’s order prevents Cencora from buying EyeSouth’s retina practices in Houston and Miami — though it clears the way for the drug distributor to snap up hundreds of other locations across the U.S.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Health systems look to ambulatory care, AI to fuel growth",
-      "url": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/",
-      "date": "2026-12-10",
-      "source": "Healthcare Dive",
-      "summary": "Hospital leaders see clinic expansion and deeper AI adoption as levers for expanding capacity and bolstering bottom lines, according to a new survey.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "How San Juan Regional Uses Oracle Health AI to Open Hospital Beds Faster",
-      "url": "https://www.healthcareittoday.com/2026/12/10/how-san-juan-regional-uses-oracle-health-ai-to-open-hospital-beds-faster/",
-      "date": "2026-12-10",
-      "source": "Healthcare IT Today",
-      "summary": "San Juan Regional Medical Center uses Oracle Health AI tools to accelerate patient throughput. Discover how removing administrative noise opens hospital beds faster and why rural IT leaders must demand true vendor…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Senate releases year-end health package",
-      "url": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863/",
-      "date": "2026-12-09",
-      "source": "Healthcare Dive",
-      "summary": "The Senate’s legislation, which is significantly more fleshed out than the bare-bones bill passed by the House Wednesday afternoon, includes price transparency, prior authorization and PBM reform.",
-      "tags": [
-        "pol"
       ]
     }
   ]
