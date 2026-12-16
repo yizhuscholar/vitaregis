@@ -1,6 +1,188 @@
 {
-  "updated": "2026-12-15T08:20:31.395128+00:00",
+  "updated": "2026-12-16T04:57:01.023801+00:00",
   "items": [
+    {
+      "title": "Morning Headlines 12/16/26",
+      "url": "https://histalk2.com/2026/12/15/morning-headlines-12-16-26/",
+      "date": "2026-12-15",
+      "source": "HIStalk",
+      "summary": "Law firms bought patient records obtained under false pretenses, health software giant Epic alleges Epic and four healthcare organizations allege in an amended federal complaint that companies obtained patient records…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "News 12/16/26",
+      "url": "https://histalk2.com/2026/12/15/news-12-16-26/",
+      "date": "2026-12-15",
+      "source": "HIStalk",
+      "summary": "Top News Epic and four healthcare organizations allege in an amended federal complaint that companies obtained patient records under the pretense of providing care and sold them to law firms. Epic says that it resolved…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+      "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "Sanders plans to push for FDA reforms, and for lower drug prices.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+      "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+      "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "The Availity Extend Solution Opens Payer Connectivity to Healthcare Builders and AI Agents",
+      "url": "https://www.healthcareittoday.com/2026/12/15/the-availity-extend-solution-opens-payer-connectivity-to-healthcare-builders-and-ai-agents/",
+      "date": "2026-12-15",
+      "source": "Healthcare IT Today",
+      "summary": "Healthcare has spent decades connecting payers and providers, but that connectivity hasn’t eliminated the administrative work happening between them. Sean Barrett, Chief Product Officer at Availity, believes the next…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
+      "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
+      "date": "2026-12-15",
+      "source": "Healthcare Dive",
+      "summary": "Large hospitals, nonprofits and Epic users are more likely to report using AI for billing, according to the KFF. But ongoing adoption continues to raise questions about the technology’s impact on healthcare costs.",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
+    {
+      "title": "Cencora completes acquisition of EyeSouth for $900M",
+      "url": "https://www.healthcaredive.com/news/cencora-completes-acquisition-of-eyesouth-for-900m/877365/",
+      "date": "2026-12-15",
+      "source": "Healthcare Dive",
+      "summary": "The drug distributor is diving deeper into the ophthalmology market by buying hundreds of EyeSouth’s retina practices, less than a week after the FTC put guardrails on the deal.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "31 states opt to push back Medicaid work requirements: KFF",
+      "url": "https://www.healthcaredive.com/news/31-states-opt-to-push-back-medicaid-work-requirements-kff/877363/",
+      "date": "2026-12-15",
+      "source": "Healthcare Dive",
+      "summary": "More than half of U.S. states will delay Medicaid work requirements by six months amid growing concerns over the rules' impact. A dozen states, however, still plan to meet the Jan. 1 deadline.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Novartis drug cleared for severe autoimmune disease",
+      "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Congress bans disability discrimination in organ transplants",
+      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "CMS plans to strip federal approval of 10 organ donation agencies",
+      "url": "https://www.healthcaredive.com/news/cms-plans-to-strip-federal-approval-of-10-organ-donation-agencies/877345/",
+      "date": "2026-12-15",
+      "source": "Healthcare Dive",
+      "summary": "The agency will send notices to the affected organ procurement organizations early next year after finding lagging donation and transplantation rates. Critics warn the move could disrupt the transplant system.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Preview Health Raises AU$1.8 Million | Ascertain Announces $24 Million Investment",
+      "url": "https://www.healthcareittoday.com/2026/12/15/preview-health-raises-au1-8-million-ascertain-announces-24-million-investment/",
+      "date": "2026-12-15",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Preview Health Enters U.S. Market With Blood Test for Brain…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "UnitedHealth wins dismissal of DOJ Medicare fraud case",
+      "url": "https://www.healthcaredive.com/news/unitedhealth-doj-medicare-fraud-case-dismissed-ma-overbilling/877337/",
+      "date": "2026-12-15",
+      "source": "Healthcare Dive",
+      "summary": "A California judge tossed out the case on Monday, ruling the DOJ’s evidence was “speculative and insufficient.” It’s a big legal victory for UnitedHealth, and one that could hamstring regulators’ future attempts to…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+      "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "source": "STAT",
+      "summary": "Hundreds of peer-reviewed papers allegedly contained data created through random number generators but presented as the results of real experiments",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "Morning Headlines 12/15/26",
       "url": "https://histalk2.com/2026/12/14/morning-headlines-12-15-26/",
@@ -32,16 +214,6 @@
       ]
     },
     {
-      "title": "STAT+: Lilly’s GLP-1 pill wins another FDA approval",
-      "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
-      "date": "2026-12-14",
-      "source": "STAT",
-      "summary": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "InterSystems and Epic Have Built a 40-Year Technology Partnership That Continues to Evolve",
       "url": "https://www.healthcareittoday.com/2026/12/14/intersystems-and-epic-have-built-a-40-year-technology-partnership-that-continues-to-evolve/",
       "date": "2026-12-14",
@@ -62,26 +234,6 @@
       ]
     },
     {
-      "title": "MedPAC to recommend inflation-based doctor pay, 1% hospital boost for 2028",
-      "url": "https://www.healthcaredive.com/news/medpac-advances-doctor-hospital-pay-recommendations/877210/",
-      "date": "2026-12-14",
-      "source": "Healthcare Dive",
-      "summary": "The Medicare advisory group plans to put forward modest rate suggestions, though commissioners said they fear their framework for assessing payment adequacy isn’t keeping up with the rapidly evolving industry.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
-      "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
-      "date": "2026-12-14",
-      "source": "STAT",
-      "summary": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "Readers Write: AI Scribes Are Moving the Documentation Burden Downstream",
       "url": "https://histalk2.com/2026/12/14/readers-write-ai-scribes-are-moving-the-documentation-burden-downstream/",
       "date": "2026-12-14",
@@ -92,16 +244,6 @@
       ]
     },
     {
-      "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
-      "date": "2026-12-14",
-      "source": "STAT",
-      "summary": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
       "title": "Antidote Health Secures $200M at $1.2B Valuation | Fault Line Announces £2.3M Pre-Seed Round",
       "url": "https://www.healthcareittoday.com/2026/12/14/antidote-health-secures-200m-at-1-2b-valuation-fault-line-announces-2-3m-pre-seed-round/",
       "date": "2026-12-14",
@@ -109,87 +251,6 @@
       "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Antidote Health Secures $200M at $1.2B Valuation to Scale…",
       "tags": [
         "biz"
-      ]
-    },
-    {
-      "title": "Congress eyes standalone healthcare package after stopgap fizzle",
-      "url": "https://www.healthcaredive.com/news/congress-healthcare-package-stopgap-fizzle-year-end/877184/",
-      "date": "2026-12-14",
-      "source": "Healthcare Dive",
-      "summary": "On Saturday, President Donald Trump signed a bill funding the government through mid-March that had been stripped of most healthcare provisions. Lawmakers have less than a week to act if they want them passed.",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "Scaling AI in patient communications without rebuilding security each time",
-      "url": "https://www.healthcaredive.com/spons/scaling-ai-in-patient-communications-without-rebuilding-security-each-time/876501/",
-      "date": "2026-12-14",
-      "source": "Healthcare Dive",
-      "summary": "Health systems want AI agents talking to patients. Rebuilding security for each one slows them down.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
-      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
-      "date": "2026-12-14",
-      "source": "STAT",
-      "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/14/26",
-      "url": "https://histalk2.com/2026/12/13/morning-headlines-12-14-26/",
-      "date": "2026-12-13",
-      "source": "HIStalk",
-      "summary": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe AI Kaiser Permanente nurses at 22 California locations will stage a two-day strike later this month over the company’s failure to meet ...",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
-      "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
-      "date": "2026-12-13",
-      "source": "STAT",
-      "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
-      "url": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
-      "date": "2026-12-11",
-      "source": "Healthcare Dive",
-      "summary": "Enrollment in Medicaid is projected to fall next year even as spending continues to grow, leaving states “almost certain” they will face a budget shortfall, according to the report.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Regulatory Strategy Starts Before the Trial – Life Sciences Today Podcast Episode 90",
-      "url": "https://www.healthcareittoday.com/2026/12/11/regulatory-strategy-starts-before-the-trial-life-sciences-today-podcast-episode-90/",
-      "date": "2026-12-11",
-      "source": "Healthcare IT Today",
-      "summary": "We’re excited to be back for another episode of the Life Sciences Today Podcast by Healthcare IT Today. My guest today is Arati Bhosale, Chief FDA & Regulatory Strategy Officer at SerenaGroup. How do you design clinical…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Your AI Agent Needs Its Own Badge: Identity and Execution Controls for Healthcare AI Agents",
-      "url": "https://www.healthcareittoday.com/2026/12/11/your-ai-agent-needs-its-own-badge-identity-and-execution-controls-for-healthcare-ai-agents/",
-      "date": "2026-12-11",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Akshita Poonia and Yadvender Singh The New Colleague with a Master Key Every nurse, physician and billing specialist has a badge that opens some doors and logs every swipe to a name,…",
-      "tags": [
-        "ai"
       ]
     }
   ]
