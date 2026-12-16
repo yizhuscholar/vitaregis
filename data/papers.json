@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:57:01.023801+00:00",
+  "updated": "2026-12-16T20:10:36.444174+00:00",
   "items": [
     {
       "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
@@ -137,105 +137,6 @@
       "ft": true
     },
     {
-      "title": "Predicting Consultation Success on Online Health Platforms Using Dynamic Knowledge Networks and Multimodal Data Fusion",
-      "authors": "Shuang Geng, Wenli Zhang, Jiaheng Xie, Gemin Liang et al.",
-      "journal": "MIS Quarterly",
-      "year": 2026,
-      "url": "https://doi.org/10.25300/misq/2025/19444",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Health Information Technology Redeployment From Targets to Acquirers in the Healthcare Industry: The Role of Co-Specialized Human Capital in Value Creation",
-      "authors": "Chengxin Cao, Gautam Ray, Mani Subramani, Alok Gupta",
-      "journal": "MIS Quarterly",
-      "year": 2026,
-      "url": "https://doi.org/10.25300/misq/2025/18693",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Reconceptualizing Patient Engagement with Mobile Healthcare Apps: A Computationally Intensive Theory Development for Patient Engagement Networks",
-      "authors": "Inkyoung Hur, Chul Woo Yoo, Jahyun Goo, Weidong Xia",
-      "journal": "MIS Quarterly",
-      "year": 2026,
-      "url": "https://doi.org/10.25300/misq/2026/19117",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Technology-Mediated Services in Healthcare: Evaluating Telehealth Delivery Models for Underserved Populations",
-      "authors": "Kyuyeon (Jenny) Rhee, Xiao Liu, Tan (Suparerk) Lekwijit, Pei-yu Chen",
-      "journal": "Information Systems Research",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/isre.2024.1104",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Does Private Equity Hurt or Improve Healthcare Value? New Evidence and Mechanisms",
-      "authors": "Minghong Yuan, Wen Wen, Indranil Bardhan",
-      "journal": "Information Systems Research",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/isre.2025.2332",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Ripples of Emotion: Unraveling the Dynamics of Emotion Flows and User Engagement in Online Healthcare Communities",
-      "authors": "Tongxin Zhou, Jingyi Sun",
-      "journal": "Information Systems Research",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/isre.2023.0724",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Healthcare at the Crossroads: Impacts of Online Health Community on Off-line Healthcare Quality and Equity",
-      "authors": "Ji Wu, Yulin Fang, J. Leon Zhao, Xinyu Zhu",
-      "journal": "Information Systems Research",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/isre.2022.0250",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Identifying Protected Health Information in Online Hacker Communities: A Multi-Task Relation Learning Approach",
-      "authors": "Cade Dacosta, Benjamin M. Ampel, Matthew J. Hashim, Hsinchun Chen",
-      "journal": "Journal of Management Information Systems",
-      "year": 2026,
-      "url": "https://doi.org/10.1080/07421222.2026.2736931",
-      "utd": true,
-      "ft": false
-    },
-    {
-      "title": "Fostering Information Disclosure in Telemental Healthcare Settings: How Telehealth Can Mitigate the Deleterious Effects of Stigma",
-      "authors": "Ryan Raimi, Paul Benjamin Lowry, Detmar W. Straub",
-      "journal": "Journal of Management Information Systems",
-      "year": 2026,
-      "url": "https://doi.org/10.1080/07421222.2026.2647466",
-      "utd": true,
-      "ft": false
-    },
-    {
-      "title": "Physicians’ Contributions to Online Healthcare Platforms: Relative Effects of Herding Cues and Feedback Types",
-      "authors": "Liuan Wang, Hillol Bala, Lu (Lucy) Yan, Xitong Guo",
-      "journal": "Journal of Management Information Systems",
-      "year": 2026,
-      "url": "https://doi.org/10.1080/07421222.2025.2602402",
-      "utd": true,
-      "ft": false
-    },
-    {
-      "title": "Do Mildly Ill Patients Really Need an Offline Doctor? Deciphering Health Choices from Artificial Intelligence Diagnostic Design and Trust Dynamics",
-      "authors": "Aihui Chen, Yaobin Lu",
-      "journal": "Journal of Management Information Systems",
-      "year": 2026,
-      "url": "https://doi.org/10.1080/07421222.2025.2602395",
-      "utd": true,
-      "ft": false
-    },
-    {
       "title": "The Digital Journey of Health Insurance Marketing: Narrative Ads and Product Page Design",
       "authors": "Yin Bai, Rui Wang, Xingyao Ren, Rajdeep Grewal",
       "journal": "Marketing Science",
@@ -326,15 +227,6 @@
       "ft": true
     },
     {
-      "title": "Judgmental Bot: Conversational Agents in Online Mental Health Screening",
-      "authors": "Ryan Raimi, Antino Kim, Sezgin Ayabakan, Alan R. Dennis",
-      "journal": "MIS Quarterly",
-      "year": 2025,
-      "url": "https://doi.org/10.25300/misq/2025/18555",
-      "utd": true,
-      "ft": true
-    },
-    {
       "title": "Algorithmic Recommendation Tools and Experiential Learning in Clinical Care",
       "authors": "Shirish Sundaresan, Isin Guler",
       "journal": "Organization Science",
@@ -358,6 +250,24 @@
       "journal": "Marketing Science",
       "year": 2022,
       "url": "https://doi.org/10.1287/mksc.2021.1331",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "The dynamics of related diversification: Evidence from the health insurance industry following the Affordable Care Act",
+      "authors": "Yue Maggie Zhou, Weikun Yang, Sendil Ethiraj",
+      "journal": "Strategic Management Journal",
+      "year": 2022,
+      "url": "https://doi.org/10.1002/smj.3472",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Health insurance benefits as a labor market friction: Evidence from a quasi‐experiment",
+      "authors": "Ulya Tsolmon, Dan Ariely",
+      "journal": "Strategic Management Journal",
+      "year": 2022,
+      "url": "https://doi.org/10.1002/smj.3378",
       "utd": true,
       "ft": true
     }

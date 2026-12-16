@@ -1,6 +1,147 @@
 {
-  "updated": "2026-12-16T04:57:01.023801+00:00",
+  "updated": "2026-12-16T20:10:36.444174+00:00",
   "items": [
+    {
+      "title": "STAT+: Were your 2026 health AI predictions right?",
+      "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "A Look at How Medtronic Ireland Combines AI and Medical Device Innovation to Advance Patient Care",
+      "url": "https://www.healthcareittoday.com/2026/12/16/a-look-at-how-medtronic-ireland-combines-ai-and-medical-device-innovation-to-advance-patient-care/",
+      "date": "2026-12-16",
+      "source": "Healthcare IT Today",
+      "summary": "Medtronic has spent decades developing medical devices, but the company’s innovation increasingly involves bringing together hardware, software, data, and artificial intelligence. During my visit to Medtronic’s Ireland…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Healthcare AI News 12/16/26",
+      "url": "https://histalk2.com/2026/12/16/healthcare-ai-news-12-16-26/",
+      "date": "2026-12-16",
+      "source": "HIStalk",
+      "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+      "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "CMS extends HealthCare.gov sign-up deadline amid enrollment friction",
+      "url": "https://www.healthcaredive.com/news/cms-extends-healthcaregov-sign-up-deadline-amid-enrollment-friction/886012/",
+      "date": "2026-12-16",
+      "source": "Healthcare Dive",
+      "summary": "Stricter ID checks enacted by the Trump administration are jamming the ACA sign-up process, raising concerns that eligible people won’t be able to enroll for 2027. The CMS pushed back the deadline in response.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Medallion Acquires A5 Healthcare | Zyter Acquires InformedDNA’s UM Business",
+      "url": "https://www.healthcareittoday.com/2026/12/16/medallion-acquires-a5-healthcare-zyter-acquires-informeddnas-um-business/",
+      "date": "2026-12-16",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Medallion Acquires A5 Healthcare, Launches a National Delegated Network…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Senate hearing puts pressure on whole-leaf kratom",
+      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+      "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+      "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
+      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+      "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
+      "date": "2026-12-16",
+      "source": "STAT",
+      "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "Morning Headlines 12/16/26",
       "url": "https://histalk2.com/2026/12/15/morning-headlines-12-16-26/",
@@ -111,146 +252,6 @@
       "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
       "tags": [
         "pol"
-      ]
-    },
-    {
-      "title": "CMS plans to strip federal approval of 10 organ donation agencies",
-      "url": "https://www.healthcaredive.com/news/cms-plans-to-strip-federal-approval-of-10-organ-donation-agencies/877345/",
-      "date": "2026-12-15",
-      "source": "Healthcare Dive",
-      "summary": "The agency will send notices to the affected organ procurement organizations early next year after finding lagging donation and transplantation rates. Critics warn the move could disrupt the transplant system.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss",
-      "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Preview Health Raises AU$1.8 Million | Ascertain Announces $24 Million Investment",
-      "url": "https://www.healthcareittoday.com/2026/12/15/preview-health-raises-au1-8-million-ascertain-announces-24-million-investment/",
-      "date": "2026-12-15",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Preview Health Enters U.S. Market With Blood Test for Brain…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "UnitedHealth wins dismissal of DOJ Medicare fraud case",
-      "url": "https://www.healthcaredive.com/news/unitedhealth-doj-medicare-fraud-case-dismissed-ma-overbilling/877337/",
-      "date": "2026-12-15",
-      "source": "Healthcare Dive",
-      "summary": "A California judge tossed out the case on Monday, ruling the DOJ’s evidence was “speculative and insufficient.” It’s a big legal victory for UnitedHealth, and one that could hamstring regulators’ future attempts to…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-      "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
-      "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
-      "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
-      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
-      "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "Hundreds of peer-reviewed papers allegedly contained data created through random number generators but presented as the results of real experiments",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/15/26",
-      "url": "https://histalk2.com/2026/12/14/morning-headlines-12-15-26/",
-      "date": "2026-12-15",
-      "source": "HIStalk",
-      "summary": "Current Health Secures $17M Following Founder’s Buyback From Best Buy Home-based care company Current Health raises $17 million in its first funding round since founder and CEO Christopher McGhee bought it back from…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
-      "date": "2026-12-14",
-      "source": "STAT",
-      "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
-      "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
-      "date": "2026-12-14",
-      "source": "STAT",
-      "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "InterSystems and Epic Have Built a 40-Year Technology Partnership That Continues to Evolve",
-      "url": "https://www.healthcareittoday.com/2026/12/14/intersystems-and-epic-have-built-a-40-year-technology-partnership-that-continues-to-evolve/",
-      "date": "2026-12-14",
-      "source": "Healthcare IT Today",
-      "summary": "The relationship between Epic and InterSystems goes back approximately 40 years, and the technology supporting that partnership has continued to modernize for new generations of care. In our recent interview, Scott…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Oura closes acquisition of Counsel Health",
-      "url": "https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/",
-      "date": "2026-12-14",
-      "source": "Healthcare Dive",
-      "summary": "Oura bought the virtual primary care company for $625 million, hoping to turn health insights from its wearables into clinical decisions.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Readers Write: AI Scribes Are Moving the Documentation Burden Downstream",
-      "url": "https://histalk2.com/2026/12/14/readers-write-ai-scribes-are-moving-the-documentation-burden-downstream/",
-      "date": "2026-12-14",
-      "source": "HIStalk",
-      "summary": "AI Scribes Are Moving the Documentation Burden DownstreamBy David Lareau David Lareau is CEO of Medicomp Systems. In conversations with health system executives, physicians, and vendors, I keep hearing that ambient AI…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Antidote Health Secures $200M at $1.2B Valuation | Fault Line Announces £2.3M Pre-Seed Round",
-      "url": "https://www.healthcareittoday.com/2026/12/14/antidote-health-secures-200m-at-1-2b-valuation-fault-line-announces-2-3m-pre-seed-round/",
-      "date": "2026-12-14",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Antidote Health Secures $200M at $1.2B Valuation to Scale…",
-      "tags": [
-        "biz"
       ]
     }
   ]
