@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-16T20:10:36.444174+00:00",
+  "updated": "2026-12-17T17:06:19.392970+00:00",
   "items": [
+    {
+      "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+      "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
+      "date": "2026-12-17",
+      "source": "STAT",
+      "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "EPtalk by Dr. Jayne 12/17/26",
+      "url": "https://histalk2.com/2026/12/17/eptalk-by-dr-jayne-12-17-26/",
+      "date": "2026-12-17",
+      "source": "HIStalk",
+      "summary": "I recently updated my browser so that it no longer displays AI-powered results. I admit that I felt a bit old-school doing that, but I was tired of having to scroll through results that were ...",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Epic’s lobbying over AI laws in its home state",
+      "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+      "date": "2026-12-17",
+      "source": "STAT",
+      "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Nurses can’t be an afterthought in AI development, execs say",
+      "url": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/",
+      "date": "2026-12-17",
+      "source": "Healthcare Dive",
+      "summary": "AI tools built for doctors don't always fit nurse workflows, adding burden instead of relief. Leaders at Mayo Clinic and Mercy say that nurse-specific AI — with direct input from its users — is necessary to ensure the…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
+      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
+      "date": "2026-12-17",
+      "source": "STAT",
+      "summary": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+      "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
+      "date": "2026-12-17",
+      "source": "STAT",
+      "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Morning Headlines 12/17/26",
+      "url": "https://histalk2.com/2026/12/16/morning-headlines-12-17-26/",
+      "date": "2026-12-17",
+      "source": "HIStalk",
+      "summary": "SuperDial raises$38.5M Series B SuperDial, which develops voice AI agents that automate payer-provider communications for insurance verification, prior authorization, and claims management, raises $38.5 million in…",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
     {
       "title": "STAT+: Were your 2026 health AI predictions right?",
       "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
@@ -39,6 +110,17 @@
       "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
       "tags": [
         "ai"
+      ]
+    },
+    {
+      "title": "Medicare AI prior authorization model shows early success, CMS says",
+      "url": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/",
+      "date": "2026-12-16",
+      "source": "Healthcare Dive",
+      "summary": "The agency released results from the first six months of the WISeR model showing the pilot has cut healthcare utilization. But whether or not that utilization was medically unnecessary is still unclear.",
+      "tags": [
+        "ai",
+        "pol"
       ]
     },
     {
@@ -82,113 +164,11 @@
       ]
     },
     {
-      "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
-      "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Senate hearing puts pressure on whole-leaf kratom",
-      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
-      "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
-      "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
-      "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
-      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
-      "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "title": "Morning Headlines 12/16/26",
       "url": "https://histalk2.com/2026/12/15/morning-headlines-12-16-26/",
       "date": "2026-12-15",
       "source": "HIStalk",
       "summary": "Law firms bought patient records obtained under false pretenses, health software giant Epic alleges Epic and four healthcare organizations allege in an amended federal complaint that companies obtained patient records…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "News 12/16/26",
-      "url": "https://histalk2.com/2026/12/15/news-12-16-26/",
-      "date": "2026-12-15",
-      "source": "HIStalk",
-      "summary": "Top News Epic and four healthcare organizations allege in an amended federal complaint that companies obtained patient records under the pretense of providing care and sold them to law firms. Epic says that it resolved…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
-      "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
-      "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "Sanders plans to push for FDA reforms, and for lower drug prices.",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
-      "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-      "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
-      "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
-      "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
       "tags": [
         "pol"
       ]
@@ -235,23 +215,33 @@
       ]
     },
     {
-      "title": "STAT+: Novartis drug cleared for severe autoimmune disease",
-      "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+      "title": "CMS plans to strip federal approval of 10 organ donation agencies",
+      "url": "https://www.healthcaredive.com/news/cms-plans-to-strip-federal-approval-of-10-organ-donation-agencies/877345/",
       "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "Novartis's drug Khondaya has won FDA approval as a treatment for Sjögren's disease, becoming the first targeted drug for the autoimmune condition.",
+      "source": "Healthcare Dive",
+      "summary": "The agency will send notices to the affected organ procurement organizations early next year after finding lagging donation and transplantation rates. Critics warn the move could disrupt the transplant system.",
       "tags": [
         "pol"
       ]
     },
     {
-      "title": "Congress bans disability discrimination in organ transplants",
-      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+      "title": "Preview Health Raises AU$1.8 Million | Ascertain Announces $24 Million Investment",
+      "url": "https://www.healthcareittoday.com/2026/12/15/preview-health-raises-au1-8-million-ascertain-announces-24-million-investment/",
       "date": "2026-12-15",
-      "source": "STAT",
-      "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Preview Health Enters U.S. Market With Blood Test for Brain…",
       "tags": [
-        "pol"
+        "biz"
+      ]
+    },
+    {
+      "title": "InterSystems and Epic Have Built a 40-Year Technology Partnership That Continues to Evolve",
+      "url": "https://www.healthcareittoday.com/2026/12/14/intersystems-and-epic-have-built-a-40-year-technology-partnership-that-continues-to-evolve/",
+      "date": "2026-12-14",
+      "source": "Healthcare IT Today",
+      "summary": "The relationship between Epic and InterSystems goes back approximately 40 years, and the technology supporting that partnership has continued to modernize for new generations of care. In our recent interview, Scott…",
+      "tags": [
+        "biz"
       ]
     }
   ]
