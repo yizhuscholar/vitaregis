@@ -1,6 +1,98 @@
 {
-  "updated": "2026-12-17T17:06:19.392970+00:00",
+  "updated": "2026-12-18T16:37:56.304133+00:00",
   "items": [
+    {
+      "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "source": "STAT",
+      "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "CDC director announces some laid-off employees are returning to agency",
+      "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "source": "STAT",
+      "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "HealthNET Systems Consulting Joins Pixel Health | Wolters Kluwer to Acquire AgileMD",
+      "url": "https://www.healthcareittoday.com/2026/12/18/healthnet-systems-consulting-joins-pixel-health-wolters-kluwer-to-acquire-agilemd/",
+      "date": "2026-12-18",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. HealthNET Systems Consulting Joins Pixel Health Expanding Healthcare…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "source": "STAT",
+      "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+      "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "source": "STAT",
+      "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Morning Headlines 12/18/26",
+      "url": "https://histalk2.com/2026/12/17/morning-headlines-12-18-26/",
+      "date": "2026-12-17",
+      "source": "HIStalk",
+      "summary": "Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care AI-powered care management company Ellipsis Health raises $70 million, bringing its total funding to $141…",
+      "tags": [
+        "ai",
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+      "date": "2026-12-17",
+      "source": "STAT",
+      "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "News 12/18/26",
+      "url": "https://histalk2.com/2026/12/17/news-12-18-26/",
+      "date": "2026-12-17",
+      "source": "HIStalk",
+      "summary": "Top News Veradigm files its delayed 10-K annual report for 2025: revenue down 3%, EPS -$3.14 versus -$2.70. From the earnings call: Veradigm says that a material weakness in its revenue accounting controls remains…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "Cúram Uses AI to Help Human Services Organizations Do More With Less",
+      "url": "https://www.healthcareittoday.com/2026/12/17/curam-uses-ai-to-help-human-services-organizations-do-more-with-less/",
+      "date": "2026-12-17",
+      "source": "Healthcare IT Today",
+      "summary": "Human services organizations face a difficult balancing act. They need to keep up with changing legislation and political priorities while working with constrained budgets and growing expectations to adopt AI. During my…",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
     {
       "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
       "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
@@ -9,6 +101,36 @@
       "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
       "tags": [
         "pol"
+      ]
+    },
+    {
+      "title": "US spent $5.7 trillion on healthcare in 2025, CMS says",
+      "url": "https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183/",
+      "date": "2026-12-17",
+      "source": "Healthcare Dive",
+      "summary": "Health spending continued to balloon last year as demand for services stayed high and care got increasingly complex, according to new data.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Are You Just Automating Old Workflows? Greenway Health’s Richard Atkin on Building for the AI Era",
+      "url": "https://www.healthcareittoday.com/2026/12/17/are-you-just-automating-old-workflows-greenway-healths-richard-atkin-on-building-for-the-ai-era/",
+      "date": "2026-12-17",
+      "source": "Healthcare IT Today",
+      "summary": "Greenway Health CEO Richard Atkin explains how the company’s newly launched, AI-native Novare platform \"shifts left\" to tackle coding, denials management, and practice operations before the visit even ends. Explore how…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "AI Agents and the Next Interface for Drug Research",
+      "url": "https://www.healthcareittoday.com/2026/12/17/ai-agents-and-the-next-interface-for-drug-research/",
+      "date": "2026-12-17",
+      "source": "Healthcare IT Today",
+      "summary": "The following is a guest article by Sujay Jadhav, CEO at Verana Health Life sciences do not lack data. In fact, they have too much of it. Researchers can pull vast amounts of information from trials, electronic health…",
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -36,27 +158,17 @@
       "url": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/",
       "date": "2026-12-17",
       "source": "Healthcare Dive",
-      "summary": "AI tools built for doctors don't always fit nurse workflows, adding burden instead of relief. Leaders at Mayo Clinic and Mercy say that nurse-specific AI — with direct input from its users — is necessary to ensure the…",
+      "summary": "AI tools built for doctors don't always fit nurse workflows, adding burden instead of relief. Leaders at Mayo Clinic and Mercy say that nurse-specific AI — with direct input from its users — is imperative.",
       "tags": [
         "ai"
       ]
     },
     {
-      "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
-      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
+      "title": "UnitedHealth restructures pharmacy division amid scrutiny",
+      "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
       "date": "2026-12-17",
-      "source": "STAT",
-      "summary": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
-      "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
-      "date": "2026-12-17",
-      "source": "STAT",
-      "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
+      "source": "Healthcare Dive",
+      "summary": "The news was announced during a jam-packed investor day Wednesday, which also included UnitedHealth’s 2027 outlook, expectations for membership losses and thoughts around its artificial intelligence returns.",
       "tags": [
         "ai"
       ]
@@ -70,26 +182,6 @@
       "tags": [
         "ai",
         "biz"
-      ]
-    },
-    {
-      "title": "STAT+: Were your 2026 health AI predictions right?",
-      "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
-      "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
-      "tags": [
-        "pol"
       ]
     },
     {
@@ -124,26 +216,6 @@
       ]
     },
     {
-      "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
-      "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
-      "date": "2026-12-16",
-      "source": "STAT",
-      "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "CMS extends HealthCare.gov sign-up deadline amid enrollment friction",
       "url": "https://www.healthcaredive.com/news/cms-extends-healthcaregov-sign-up-deadline-amid-enrollment-friction/886012/",
       "date": "2026-12-16",
@@ -164,26 +236,6 @@
       ]
     },
     {
-      "title": "Morning Headlines 12/16/26",
-      "url": "https://histalk2.com/2026/12/15/morning-headlines-12-16-26/",
-      "date": "2026-12-15",
-      "source": "HIStalk",
-      "summary": "Law firms bought patient records obtained under false pretenses, health software giant Epic alleges Epic and four healthcare organizations allege in an amended federal complaint that companies obtained patient records…",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "The Availity Extend Solution Opens Payer Connectivity to Healthcare Builders and AI Agents",
-      "url": "https://www.healthcareittoday.com/2026/12/15/the-availity-extend-solution-opens-payer-connectivity-to-healthcare-builders-and-ai-agents/",
-      "date": "2026-12-15",
-      "source": "Healthcare IT Today",
-      "summary": "Healthcare has spent decades connecting payers and providers, but that connectivity hasn’t eliminated the administrative work happening between them. Sean Barrett, Chief Product Officer at Availity, believes the next…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
       "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
       "date": "2026-12-15",
@@ -191,56 +243,6 @@
       "summary": "Large hospitals, nonprofits and Epic users are more likely to report using AI for billing, according to the KFF. But ongoing adoption continues to raise questions about the technology’s impact on healthcare costs.",
       "tags": [
         "ai",
-        "biz"
-      ]
-    },
-    {
-      "title": "Cencora completes acquisition of EyeSouth for $900M",
-      "url": "https://www.healthcaredive.com/news/cencora-completes-acquisition-of-eyesouth-for-900m/877365/",
-      "date": "2026-12-15",
-      "source": "Healthcare Dive",
-      "summary": "The drug distributor is diving deeper into the ophthalmology market by buying hundreds of EyeSouth’s retina practices, less than a week after the FTC put guardrails on the deal.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "31 states opt to push back Medicaid work requirements: KFF",
-      "url": "https://www.healthcaredive.com/news/31-states-opt-to-push-back-medicaid-work-requirements-kff/877363/",
-      "date": "2026-12-15",
-      "source": "Healthcare Dive",
-      "summary": "More than half of U.S. states will delay Medicaid work requirements by six months amid growing concerns over the rules' impact. A dozen states, however, still plan to meet the Jan. 1 deadline.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "CMS plans to strip federal approval of 10 organ donation agencies",
-      "url": "https://www.healthcaredive.com/news/cms-plans-to-strip-federal-approval-of-10-organ-donation-agencies/877345/",
-      "date": "2026-12-15",
-      "source": "Healthcare Dive",
-      "summary": "The agency will send notices to the affected organ procurement organizations early next year after finding lagging donation and transplantation rates. Critics warn the move could disrupt the transplant system.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Preview Health Raises AU$1.8 Million | Ascertain Announces $24 Million Investment",
-      "url": "https://www.healthcareittoday.com/2026/12/15/preview-health-raises-au1-8-million-ascertain-announces-24-million-investment/",
-      "date": "2026-12-15",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Preview Health Enters U.S. Market With Blood Test for Brain…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "InterSystems and Epic Have Built a 40-Year Technology Partnership That Continues to Evolve",
-      "url": "https://www.healthcareittoday.com/2026/12/14/intersystems-and-epic-have-built-a-40-year-technology-partnership-that-continues-to-evolve/",
-      "date": "2026-12-14",
-      "source": "Healthcare IT Today",
-      "summary": "The relationship between Epic and InterSystems goes back approximately 40 years, and the technology supporting that partnership has continued to modernize for new generations of care. In our recent interview, Scott…",
-      "tags": [
         "biz"
       ]
     }
