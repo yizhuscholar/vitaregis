@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-18T16:37:56.304133+00:00",
+  "updated": "2026-12-19T15:42:28.961643+00:00",
   "items": [
+    {
+      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "source": "STAT",
+      "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "HHS reins in 340B discounts for STD, tuberculosis clinics",
+      "url": "https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323/",
+      "date": "2026-12-18",
+      "source": "Healthcare Dive",
+      "summary": "New program eligibility requirements will end a decade-long policy that allowed STD and TB clinics to get 340B discounts if they received free supplies, closing a major loophole, per the HHS.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "California sues CMS for blocking $2.3B in Medicaid funding",
+      "url": "https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/",
+      "date": "2026-12-18",
+      "source": "Healthcare Dive",
+      "summary": "The state alleges the CMS unlawfully stopped the funds due to California’s political opposition to the Trump administration. Financing for California’s in-home care program is on the line.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
     {
       "title": "STAT+: Claude ‘conjectures’ some very weird biology",
       "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
@@ -144,16 +175,6 @@
       ]
     },
     {
-      "title": "STAT+: Epic’s lobbying over AI laws in its home state",
-      "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
-      "date": "2026-12-17",
-      "source": "STAT",
-      "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "title": "Nurses can’t be an afterthought in AI development, execs say",
       "url": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/",
       "date": "2026-12-17",
@@ -202,48 +223,6 @@
       "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "Medicare AI prior authorization model shows early success, CMS says",
-      "url": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/",
-      "date": "2026-12-16",
-      "source": "Healthcare Dive",
-      "summary": "The agency released results from the first six months of the WISeR model showing the pilot has cut healthcare utilization. But whether or not that utilization was medically unnecessary is still unclear.",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
-      "title": "CMS extends HealthCare.gov sign-up deadline amid enrollment friction",
-      "url": "https://www.healthcaredive.com/news/cms-extends-healthcaregov-sign-up-deadline-amid-enrollment-friction/886012/",
-      "date": "2026-12-16",
-      "source": "Healthcare Dive",
-      "summary": "Stricter ID checks enacted by the Trump administration are jamming the ACA sign-up process, raising concerns that eligible people won’t be able to enroll for 2027. The CMS pushed back the deadline in response.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Medallion Acquires A5 Healthcare | Zyter Acquires InformedDNA’s UM Business",
-      "url": "https://www.healthcareittoday.com/2026/12/16/medallion-acquires-a5-healthcare-zyter-acquires-informeddnas-um-business/",
-      "date": "2026-12-16",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Medallion Acquires A5 Healthcare, Launches a National Delegated Network…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
-      "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
-      "date": "2026-12-15",
-      "source": "Healthcare Dive",
-      "summary": "Large hospitals, nonprofits and Epic users are more likely to report using AI for billing, according to the KFF. But ongoing adoption continues to raise questions about the technology’s impact on healthcare costs.",
-      "tags": [
-        "ai",
-        "biz"
       ]
     }
   ]
