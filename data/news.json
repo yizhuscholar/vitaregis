@@ -1,6 +1,137 @@
 {
-  "updated": "2026-12-20T15:57:38.957356+00:00",
+  "updated": "2026-12-21T20:05:12.267448+00:00",
   "items": [
+    {
+      "title": "UnitedHealth hit with $2M fine for overcharging MA patients",
+      "url": "https://www.healthcaredive.com/news/unitedhealth-hit-with-2m-fine-for-overcharging-ma-patients/886435/",
+      "date": "2026-12-21",
+      "source": "Healthcare Dive",
+      "summary": "The CMS attributes the extra charges to ‘defects’ in the healthcare company’s monitoring processes. UnitedHealth can appeal the decision.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
+      "url": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/",
+      "date": "2026-12-21",
+      "source": "Healthcare Dive",
+      "summary": "The Coalition for Health AI’s latest guidance aims to help organizations fight AI-backed cyber crime, and use that same AI technology to shore up security in their own systems.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Curbside Consult with Dr. Jayne 12/21/26",
+      "url": "https://histalk2.com/2026/12/21/curbside-consult-with-dr-jayne-12-21-26/",
+      "date": "2026-12-21",
+      "source": "HIStalk",
+      "summary": "’Tis the season for college-aged family members to make the rounds visiting relatives, so I was able to have some great conversations about how AI is being used in undergraduate education. I was curious whether ...",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: FDA raises concerns about bias with Praxis trial",
+      "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
+      "date": "2026-12-21",
+      "source": "STAT",
+      "summary": "The FDA rejected Praxis Precision Medicines' epilepsy therapy, and it's now released the complete response letter to that lays out the reasons for the rejection.",
+      "tags": [
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss",
+      "date": "2026-12-21",
+      "source": "STAT",
+      "summary": "The FDA announced a proposed rule to speed clinical trials and named nine companies that will participate in a pilot program aimed at reducing timelines",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Readers Write: Patients Almost Never Refuse the AI Scribe. That Should Worry You",
+      "url": "https://histalk2.com/2026/12/21/readers-write-patients-almost-never-refuse-the-ai-scribe-that-should-worry-you/",
+      "date": "2026-12-21",
+      "source": "HIStalk",
+      "summary": "Patients Almost Never Refuse the AI Scribe. That Should Worry YouBy Nargiza Noimann-Zander Nargiza Noimann-Zander, MBA is founder of X-Technology. Ask a practice leader how patients react to the AI scribe and the answer…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Senate passes healthcare package in Congress’ final hours",
+      "url": "https://www.healthcaredive.com/news/senate-passes-healthcare-package-congress-final-hours/886393/",
+      "date": "2026-12-21",
+      "source": "Healthcare Dive",
+      "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk for his signature.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Lenora Health Raises $7.5 Million Led by Edison Partners | Smirk Health Raises $12 Million",
+      "url": "https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/",
+      "date": "2026-12-21",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Lenora Health Raises $7.5 Million Led by Edison Partners to Help…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
+      "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
+      "date": "2026-12-21",
+      "source": "STAT",
+      "summary": "Hannah Neprash, a health economist, on why the challenge facing health insurers: deciding how much to pay for clinical AI.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+      "date": "2026-12-21",
+      "source": "STAT",
+      "summary": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+      "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+      "date": "2026-12-20",
+      "source": "STAT",
+      "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Morning Headlines 12/21/26",
+      "url": "https://histalk2.com/2026/12/20/morning-headlines-12-21-26/",
+      "date": "2026-12-20",
+      "source": "HIStalk",
+      "summary": "Users Unable to Access AdvancedMD Services AdvancedMD takes its systems offline to investigate an unspecified security concern. Rogue AI cripples UK banks and hospitals in Chatham House war game A simulated national…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Bonus Features – December 20, 2026 – 53% of hospitals are participating in TEFCA, 89% of healthcare execs expect AI to increase administrative volume, plus 28 more stories",
+      "url": "https://www.healthcareittoday.com/2026/12/20/bonus-features-december-20-2026-53-of-hospitals-are-participating-in-tefca-89-of-healthcare-execs-expect-ai-to-increase-administrative-volume-plus-28-more-stories/",
+      "date": "2026-12-20",
+      "source": "Healthcare IT Today",
+      "summary": "Welcome to the weekly edition of Healthcare IT Today Bonus Features. This article will be a weekly roundup of interesting stories, product announcements, new hires, partnerships, research studies, awards, sales, and…",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
       "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
@@ -63,78 +194,6 @@
       ]
     },
     {
-      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-      "date": "2026-12-18",
-      "source": "STAT",
-      "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
-      "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
-      "date": "2026-12-18",
-      "source": "STAT",
-      "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/18/26",
-      "url": "https://histalk2.com/2026/12/17/morning-headlines-12-18-26/",
-      "date": "2026-12-17",
-      "source": "HIStalk",
-      "summary": "Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care AI-powered care management company Ellipsis Health raises $70 million, bringing its total funding to $141…",
-      "tags": [
-        "ai",
-        "biz"
-      ]
-    },
-    {
-      "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
-      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
-      "date": "2026-12-17",
-      "source": "STAT",
-      "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "News 12/18/26",
-      "url": "https://histalk2.com/2026/12/17/news-12-18-26/",
-      "date": "2026-12-17",
-      "source": "HIStalk",
-      "summary": "Top News Veradigm files its delayed 10-K annual report for 2025: revenue down 3%, EPS -$3.14 versus -$2.70. From the earnings call: Veradigm says that a material weakness in its revenue accounting controls remains…",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "Cúram Uses AI to Help Human Services Organizations Do More With Less",
-      "url": "https://www.healthcareittoday.com/2026/12/17/curam-uses-ai-to-help-human-services-organizations-do-more-with-less/",
-      "date": "2026-12-17",
-      "source": "Healthcare IT Today",
-      "summary": "Human services organizations face a difficult balancing act. They need to keep up with changing legislation and political priorities while working with constrained budgets and growing expectations to adopt AI. During my…",
-      "tags": [
-        "ai",
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
-      "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
-      "date": "2026-12-17",
-      "source": "STAT",
-      "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
       "title": "US spent $5.7 trillion on healthcare in 2025, CMS says",
       "url": "https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183/",
       "date": "2026-12-17",
@@ -142,87 +201,6 @@
       "summary": "Health spending continued to balloon last year as demand for services stayed high and care got increasingly complex, according to new data.",
       "tags": [
         "pol"
-      ]
-    },
-    {
-      "title": "Are You Just Automating Old Workflows? Greenway Health’s Richard Atkin on Building for the AI Era",
-      "url": "https://www.healthcareittoday.com/2026/12/17/are-you-just-automating-old-workflows-greenway-healths-richard-atkin-on-building-for-the-ai-era/",
-      "date": "2026-12-17",
-      "source": "Healthcare IT Today",
-      "summary": "Greenway Health CEO Richard Atkin explains how the company’s newly launched, AI-native Novare platform \"shifts left\" to tackle coding, denials management, and practice operations before the visit even ends. Explore how…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "AI Agents and the Next Interface for Drug Research",
-      "url": "https://www.healthcareittoday.com/2026/12/17/ai-agents-and-the-next-interface-for-drug-research/",
-      "date": "2026-12-17",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Sujay Jadhav, CEO at Verana Health Life sciences do not lack data. In fact, they have too much of it. Researchers can pull vast amounts of information from trials, electronic health…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "EPtalk by Dr. Jayne 12/17/26",
-      "url": "https://histalk2.com/2026/12/17/eptalk-by-dr-jayne-12-17-26/",
-      "date": "2026-12-17",
-      "source": "HIStalk",
-      "summary": "I recently updated my browser so that it no longer displays AI-powered results. I admit that I felt a bit old-school doing that, but I was tired of having to scroll through results that were ...",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Nurses can’t be an afterthought in AI development, execs say",
-      "url": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/",
-      "date": "2026-12-17",
-      "source": "Healthcare Dive",
-      "summary": "AI tools built for doctors don't always fit nurse workflows, adding burden instead of relief. Leaders at Mayo Clinic and Mercy say that nurse-specific AI — with direct input from its users — is imperative.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "UnitedHealth restructures pharmacy division amid scrutiny",
-      "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
-      "date": "2026-12-17",
-      "source": "Healthcare Dive",
-      "summary": "The news was announced during a jam-packed investor day Wednesday, which also included UnitedHealth’s 2027 outlook, expectations for membership losses and thoughts around its artificial intelligence returns.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Morning Headlines 12/17/26",
-      "url": "https://histalk2.com/2026/12/16/morning-headlines-12-17-26/",
-      "date": "2026-12-17",
-      "source": "HIStalk",
-      "summary": "SuperDial raises$38.5M Series B SuperDial, which develops voice AI agents that automate payer-provider communications for insurance verification, prior authorization, and claims management, raises $38.5 million in…",
-      "tags": [
-        "ai",
-        "biz"
-      ]
-    },
-    {
-      "title": "A Look at How Medtronic Ireland Combines AI and Medical Device Innovation to Advance Patient Care",
-      "url": "https://www.healthcareittoday.com/2026/12/16/a-look-at-how-medtronic-ireland-combines-ai-and-medical-device-innovation-to-advance-patient-care/",
-      "date": "2026-12-16",
-      "source": "Healthcare IT Today",
-      "summary": "Medtronic has spent decades developing medical devices, but the company’s innovation increasingly involves bringing together hardware, software, data, and artificial intelligence. During my visit to Medtronic’s Ireland…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Healthcare AI News 12/16/26",
-      "url": "https://histalk2.com/2026/12/16/healthcare-ai-news-12-16-26/",
-      "date": "2026-12-16",
-      "source": "HIStalk",
-      "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time…",
-      "tags": [
-        "ai"
       ]
     }
   ]
