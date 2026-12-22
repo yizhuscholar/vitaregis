@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:05:12.267448+00:00",
+  "updated": "2026-12-22T17:51:26.479304+00:00",
   "items": [
     {
       "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
@@ -137,6 +137,33 @@
       "ft": true
     },
     {
+      "title": "Predicting Consultation Success on Online Health Platforms Using Dynamic Knowledge Networks and Multimodal Data Fusion",
+      "authors": "Shuang Geng, Wenli Zhang, Jiaheng Xie, Gemin Liang et al.",
+      "journal": "MIS Quarterly",
+      "year": 2026,
+      "url": "https://doi.org/10.25300/misq/2025/19444",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Health Information Technology Redeployment From Targets to Acquirers in the Healthcare Industry: The Role of Co-Specialized Human Capital in Value Creation",
+      "authors": "Chengxin Cao, Gautam Ray, Mani Subramani, Alok Gupta",
+      "journal": "MIS Quarterly",
+      "year": 2026,
+      "url": "https://doi.org/10.25300/misq/2025/18693",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Reconceptualizing Patient Engagement with Mobile Healthcare Apps: A Computationally Intensive Theory Development for Patient Engagement Networks",
+      "authors": "Inkyoung Hur, Chul Woo Yoo, Jahyun Goo, Weidong Xia",
+      "journal": "MIS Quarterly",
+      "year": 2026,
+      "url": "https://doi.org/10.25300/misq/2026/19117",
+      "utd": true,
+      "ft": true
+    },
+    {
       "title": "Technology-Mediated Services in Healthcare: Evaluating Telehealth Delivery Models for Underserved Populations",
       "authors": "Kyuyeon (Jenny) Rhee, Xiao Liu, Tan (Suparerk) Lekwijit, Pei-yu Chen",
       "journal": "Information Systems Research",
@@ -209,11 +236,47 @@
       "ft": false
     },
     {
+      "title": "The Digital Journey of Health Insurance Marketing: Narrative Ads and Product Page Design",
+      "authors": "Yin Bai, Rui Wang, Xingyao Ren, Rajdeep Grewal",
+      "journal": "Marketing Science",
+      "year": 2026,
+      "url": "https://doi.org/10.1287/mksc.2025.0168",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Does Premium Version Adoption in mHealth Improve User Engagement and Health-Related Outcomes?",
+      "authors": "Yikun Jiang, Kosuke Uetake, Nathan Yang",
+      "journal": "Marketing Science",
+      "year": 2026,
+      "url": "https://doi.org/10.1287/mksc.2022.0437",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Bargaining and Network Effects in Two-Sided Platforms: Evidence from Online Healthcare",
+      "authors": "Xu Zhang, Junhong Chu, Puneet Manchanda",
+      "journal": "Marketing Science",
+      "year": 2026,
+      "url": "https://doi.org/10.1287/mksc.2024.0922",
+      "utd": true,
+      "ft": true
+    },
+    {
       "title": "Information processing, mutual understanding, and organization design in healthcare",
       "authors": "John Joseph, Alex James Wilson, Jay Park, Daniel Chow",
       "journal": "Strategic Management Journal",
       "year": 2026,
       "url": "https://doi.org/10.1002/smj.70116",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Transactive Memory Systems and Hospital Trauma Team Performance: Shared Experience in Action Teams",
+      "authors": "Linda Argote, Jerry Guo, Ki-Won Haan, Matthew R. Rosengart et al.",
+      "journal": "Organization Science",
+      "year": 2026,
+      "url": "https://doi.org/10.1287/orsc.2024.19022",
       "utd": true,
       "ft": true
     },
@@ -263,6 +326,24 @@
       "ft": true
     },
     {
+      "title": "Judgmental Bot: Conversational Agents in Online Mental Health Screening",
+      "authors": "Ryan Raimi, Antino Kim, Sezgin Ayabakan, Alan R. Dennis",
+      "journal": "MIS Quarterly",
+      "year": 2025,
+      "url": "https://doi.org/10.25300/misq/2025/18555",
+      "utd": true,
+      "ft": true
+    },
+    {
+      "title": "Algorithmic Recommendation Tools and Experiential Learning in Clinical Care",
+      "authors": "Shirish Sundaresan, Isin Guler",
+      "journal": "Organization Science",
+      "year": 2025,
+      "url": "https://doi.org/10.1287/orsc.2022.16738",
+      "utd": true,
+      "ft": true
+    },
+    {
       "title": "Gender gap in STEM entrepreneurship: Effects of the Affordable Care Act reform",
       "authors": "Jiayi Bao",
       "journal": "Strategic Management Journal",
@@ -272,20 +353,11 @@
       "ft": true
     },
     {
-      "title": "The dynamics of related diversification: Evidence from the health insurance industry following the Affordable Care Act",
-      "authors": "Yue Maggie Zhou, Weikun Yang, Sendil Ethiraj",
-      "journal": "Strategic Management Journal",
+      "title": "Network Formation and Bargaining in Vertical Markets: The Case of Narrow Networks in Health Insurance",
+      "authors": "Soheil Ghili",
+      "journal": "Marketing Science",
       "year": 2022,
-      "url": "https://doi.org/10.1002/smj.3472",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "Health insurance benefits as a labor market friction: Evidence from a quasi‐experiment",
-      "authors": "Ulya Tsolmon, Dan Ariely",
-      "journal": "Strategic Management Journal",
-      "year": 2022,
-      "url": "https://doi.org/10.1002/smj.3378",
+      "url": "https://doi.org/10.1287/mksc.2021.1331",
       "utd": true,
       "ft": true
     }
