@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:51:26.479304+00:00",
+  "updated": "2026-12-24T17:34:15.969973+00:00",
   "items": [
     {
       "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
@@ -101,6 +101,15 @@
       "ft": true
     },
     {
+      "title": "EXPRESS: Design of a Non-Profit Telehealth-to-Hospital System for Specialized Services",
+      "authors": "Lan Jin, Hui Zhao, Nicholas C. Petruzzi, Yuting Yuan et al.",
+      "journal": "Production and Operations Management",
+      "year": 2026,
+      "url": "https://doi.org/10.1177/10591478261520815",
+      "utd": false,
+      "ft": true
+    },
+    {
       "title": "The rise of cross-asset supply chain linkages: Do stock investors care about global commodity risk?",
       "authors": "Chenchen Li, Liangfei Qiu, Jiaqi Jiang",
       "journal": "Production and Operations Management",
@@ -124,15 +133,6 @@
       "journal": "Production and Operations Management",
       "year": 2026,
       "url": "https://doi.org/10.1177/10591478261510191",
-      "utd": false,
-      "ft": true
-    },
-    {
-      "title": "EXPRESS: Bridging the Gap: The Impact of Online Booking of Healthcare Appointments Service",
-      "authors": "Liuyi He, Jifeng Luo, Panpan Wang, Zhiyan Wu et al.",
-      "journal": "Production and Operations Management",
-      "year": 2026,
-      "url": "https://doi.org/10.1177/10591478261505549",
       "utd": false,
       "ft": true
     },
