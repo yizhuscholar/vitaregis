@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24T17:34:15.969973+00:00",
+  "updated": "2026-12-25T17:30:12.473994+00:00",
   "items": [
+    {
+      "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+      "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+      "date": "2026-12-24",
+      "source": "STAT",
+      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Ambient Scribes Proved Themselves In Primary Care. Specialty Clinics Should Test Them Differently.",
+      "url": "https://www.healthcareittoday.com/2026/12/24/ambient-scribes-proved-themselves-in-primary-care-specialty-clinics-should-test-them-differently/",
+      "date": "2026-12-24",
+      "source": "Healthcare IT Today",
+      "summary": "The following is a guest article by Sergei Gorlovetsky, Founder and CEO, Fertiligent AI Primary care has taken to ambient AI scribes quickly. The Permanente Medical Group in Northern California turned one on in October…",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "SuperDial Raises $38.5M | Ellipsis Health Raises $70 Million Series B",
       "url": "https://www.healthcareittoday.com/2026/12/24/superdial-raises-38-5m-ellipsis-health-raises-70-million-series-b/",
@@ -132,26 +152,6 @@
       "summary": "The No Surprises Act’s dispute process has yielded provider payouts several times above Medicare rates, far exceeding estimated in-network prices from before the law, according to a Brookings report.",
       "tags": [
         "pol"
-      ]
-    },
-    {
-      "title": "How Pharma Brands Can Protect Accuracy in AI Answers",
-      "url": "https://www.healthcareittoday.com/2026/12/22/how-pharma-brands-can-protect-accuracy-in-ai-answers/",
-      "date": "2026-12-22",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Tom Newton, Chief Marketing Officer at Jasper More people are turning to AI to research symptoms, compare treatments and learn about new medications. KFF polling shows that monthly…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Current Health Raises $17 Million | Elucid Upsizes Series D Financing to $80 Million",
-      "url": "https://www.healthcareittoday.com/2026/12/22/current-health-raises-17-million-elucid-upsizes-series-d-financing-to-80-million/",
-      "date": "2026-12-22",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Current Health Raises $17 Million to Scale Delivery of Advanced…",
-      "tags": [
-        "biz"
       ]
     },
     {
