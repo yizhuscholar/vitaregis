@@ -1,6 +1,77 @@
 {
-  "updated": "2026-12-27T17:16:41.699509+00:00",
+  "updated": "2026-12-28T21:23:11.356722+00:00",
   "items": [
+    {
+      "title": "Healthcare AI and Automation – 2027 Health IT Predictions",
+      "url": "https://www.healthcareittoday.com/2026/12/28/healthcare-ai-and-automation-2027-health-it-predictions/",
+      "date": "2026-12-28",
+      "source": "Healthcare IT Today",
+      "summary": "As we wrap up another great year in health IT and get ready for a new one to begin in 2027, it is once again time for everyone’s favorite annual tradition of Health IT Predictions! We reached out to our incredible…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Plutus Health Announces Strategic Investment | SpendRule Raises $4 Million",
+      "url": "https://www.healthcareittoday.com/2026/12/28/plutus-health-announces-strategic-investment-spendrule-raises-4-million/",
+      "date": "2026-12-28",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Plutus Health Announces Strategic Investment from Lovell Minnick…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: 3 major trends to watch in telehealth",
+      "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+      "date": "2026-12-28",
+      "source": "STAT",
+      "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+      "tags": [
+        "ai",
+        "pol"
+      ]
+    },
+    {
+      "title": "Opinion: HIV prevention is being held back by American health policy",
+      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+      "date": "2026-12-28",
+      "source": "STAT",
+      "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+      "date": "2026-12-28",
+      "source": "STAT",
+      "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "Morning Headlines 12/28/26",
+      "url": "https://histalk2.com/2026/12/27/morning-headlines-12-28-26/",
+      "date": "2026-12-27",
+      "source": "HIStalk",
+      "summary": "Orlando Health Officials say cyberattack is contained Orlando Health continues its recovery from a cyberattack that forced it to take systems offline on December 20 and focuses on protecting from the Artex AI hacking…",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Bonus Features – December 27, 2026 – Use of AI for diagnostics in dentistry up 67% this year, plus 13 other stories",
+      "url": "https://www.healthcareittoday.com/2026/12/27/bonus-features-december-27-2026-use-of-ai-for-diagnostics-in-dentistry-up-67-this-year-plus-13-other-stories/",
+      "date": "2026-12-27",
+      "source": "Healthcare IT Today",
+      "summary": "Welcome to the weekly edition of Healthcare IT Today Bonus Features. This article will be a weekly roundup of interesting stories, product announcements, new hires, partnerships, research studies, awards, sales, and…",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
       "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
@@ -49,27 +120,6 @@
       "source": "STAT",
       "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
       "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Taming Radiology AI Sprawl: Philips Gives CIOs a Single Point of Governance With Open Orchestration",
-      "url": "https://www.healthcareittoday.com/2026/12/23/taming-radiology-ai-sprawl-philips-gives-cios-a-single-point-of-governance-with-open-orchestration/",
-      "date": "2026-12-23",
-      "source": "Healthcare IT Today",
-      "summary": "Adding more imaging AI quickly creates operational drag when IT and radiology teams must govern a growing patchwork of commercial and homegrown models. In this RSNA26 interview, Philips Chief AI Officer Shez Partovi…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "How athenahealth is Connecting Epic, Anthropic’s Claude, and Payer Contracts Into One Ecosystem",
-      "url": "https://www.healthcareittoday.com/2026/12/23/how-athenahealth-is-connecting-epic-anthropics-claude-and-payer-contracts-into-one-ecosystem/",
-      "date": "2026-12-23",
-      "source": "Healthcare IT Today",
-      "summary": "Independent practices are losing time to fragmented referral handoffs, risking patient privacy as consumers paste records into public LLMs, and leaking revenue to silent payer underpayments. In this interview,…",
-      "tags": [
-        "biz",
         "pol"
       ]
     },
@@ -125,71 +175,11 @@
       ]
     },
     {
-      "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
-      "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
-      "date": "2026-12-22",
-      "source": "STAT",
-      "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
       "title": "Providers get upwards of 500% of Medicare rates from No Surprises arbitration",
       "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
       "date": "2026-12-22",
       "source": "Healthcare Dive",
       "summary": "The No Surprises Act’s dispute process has yielded provider payouts several times above Medicare rates, far exceeding estimated in-network prices from before the law, according to a Brookings report.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "UnitedHealth hit with $2M fine for overcharging MA patients",
-      "url": "https://www.healthcaredive.com/news/unitedhealth-hit-with-2m-fine-for-overcharging-ma-patients/886435/",
-      "date": "2026-12-21",
-      "source": "Healthcare Dive",
-      "summary": "The CMS attributes the extra charges to ‘defects’ in the healthcare company’s monitoring processes. UnitedHealth can appeal the decision.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
-      "url": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/",
-      "date": "2026-12-21",
-      "source": "Healthcare Dive",
-      "summary": "The Coalition for Health AI’s latest guidance aims to help organizations fight AI cybercrime and use that same technology to shore up their own security.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Curbside Consult with Dr. Jayne 12/21/26",
-      "url": "https://histalk2.com/2026/12/21/curbside-consult-with-dr-jayne-12-21-26/",
-      "date": "2026-12-21",
-      "source": "HIStalk",
-      "summary": "’Tis the season for college-aged family members to make the rounds visiting relatives, so I was able to have some great conversations about how AI is being used in undergraduate education. I was curious whether ...",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Readers Write: Patients Almost Never Refuse the AI Scribe. That Should Worry You",
-      "url": "https://histalk2.com/2026/12/21/readers-write-patients-almost-never-refuse-the-ai-scribe-that-should-worry-you/",
-      "date": "2026-12-21",
-      "source": "HIStalk",
-      "summary": "Patients Almost Never Refuse the AI Scribe. That Should Worry YouBy Nargiza Noimann-Zander Nargiza Noimann-Zander, MBA is founder of X-Technology. Ask a practice leader how patients react to the AI scribe and the answer…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Senate passes healthcare package in Congress’ final hours",
-      "url": "https://www.healthcaredive.com/news/senate-passes-healthcare-package-congress-final-hours/886393/",
-      "date": "2026-12-21",
-      "source": "Healthcare Dive",
-      "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, now heads to the president’s desk.",
       "tags": [
         "pol"
       ]
