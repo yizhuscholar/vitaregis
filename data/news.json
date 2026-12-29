@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-28T21:23:11.356722+00:00",
+  "updated": "2026-12-29T18:33:52.567659+00:00",
   "items": [
+    {
+      "title": "Bean Raises $15 Million | Zoom Invests in Medaica",
+      "url": "https://www.healthcareittoday.com/2026/12/29/bean-raises-15-million-zoom-invests-in-medaica/",
+      "date": "2026-12-29",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. Bean Raises $15 Million to Expand Insurance-Covered Childhood…",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+      "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+      "date": "2026-12-29",
+      "source": "STAT",
+      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "3 questions about drug and addiction policy to watch",
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "date": "2026-12-29",
+      "source": "STAT",
+      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+      "tags": [
+        "pol"
+      ]
+    },
     {
       "title": "Healthcare AI and Automation – 2027 Health IT Predictions",
       "url": "https://www.healthcareittoday.com/2026/12/28/healthcare-ai-and-automation-2027-health-it-predictions/",
@@ -83,27 +113,6 @@
       ]
     },
     {
-      "title": "Ambient Scribes Proved Themselves In Primary Care. Specialty Clinics Should Test Them Differently.",
-      "url": "https://www.healthcareittoday.com/2026/12/24/ambient-scribes-proved-themselves-in-primary-care-specialty-clinics-should-test-them-differently/",
-      "date": "2026-12-24",
-      "source": "Healthcare IT Today",
-      "summary": "The following is a guest article by Sergei Gorlovetsky, Founder and CEO, Fertiligent AI Primary care has taken to ambient AI scribes quickly. The Permanente Medical Group in Northern California turned one on in October…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "SuperDial Raises $38.5M | Ellipsis Health Raises $70 Million Series B",
-      "url": "https://www.healthcareittoday.com/2026/12/24/superdial-raises-38-5m-ellipsis-health-raises-70-million-series-b/",
-      "date": "2026-12-24",
-      "source": "Healthcare IT Today",
-      "summary": "Check out today’s featured companies who have recently raised a round of funding, and be sure to check out the full list of past healthcare IT fundings. SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare…",
-      "tags": [
-        "ai",
-        "biz"
-      ]
-    },
-    {
       "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
       "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
       "date": "2026-12-24",
@@ -160,26 +169,6 @@
       "date": "2026-12-23",
       "source": "Healthcare Dive",
       "summary": "More than 113 million individuals were impacted by the hundreds of data breaches reported to the HHS’ Office for Civil Rights in 2026.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
-      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
-      "date": "2026-12-23",
-      "source": "STAT",
-      "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Providers get upwards of 500% of Medicare rates from No Surprises arbitration",
-      "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
-      "date": "2026-12-22",
-      "source": "Healthcare Dive",
-      "summary": "The No Surprises Act’s dispute process has yielded provider payouts several times above Medicare rates, far exceeding estimated in-network prices from before the law, according to a Brookings report.",
       "tags": [
         "pol"
       ]
