@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-29T18:33:52.567659+00:00",
+  "updated": "2026-12-30T23:10:46.224576+00:00",
   "items": [
+    {
+      "title": "Transparency Is a Regulation. It Isn’t a Cost-Saving Strategy.",
+      "url": "https://www.healthcareittoday.com/2026/12/30/transparency-is-a-regulation-it-isnt-a-cost-saving-strategy/",
+      "date": "2026-12-30",
+      "source": "Healthcare IT Today",
+      "summary": "The following is a guest article by Ronald Dixon, MD, Founder and CEO at CareHive Health Why publishing prices hasn’t lowered healthcare spend—and how health plans can close the gap between information and action. In my…",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+      "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+      "date": "2026-12-30",
+      "source": "STAT",
+      "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+      "tags": [
+        "ai",
+        "biz",
+        "pol"
+      ]
+    },
+    {
+      "title": "Opinion: How the U.S. medical school association thinks about AI",
+      "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+      "date": "2026-12-30",
+      "source": "STAT",
+      "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+      "date": "2026-12-30",
+      "source": "STAT",
+      "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+      "tags": [
+        "biz"
+      ]
+    },
+    {
+      "title": "News 12/30/26",
+      "url": "https://histalk2.com/2026/12/29/news-12-30-26/",
+      "date": "2026-12-29",
+      "source": "HIStalk",
+      "summary": "Top News Orlando Health completes census reconciliation and will begin bringing Epic back online Thursday following a December 20 cyberattack that involved the Artex AI-powered hacking tool. A health system update says,…",
+      "tags": [
+        "ai"
+      ]
+    },
     {
       "title": "Bean Raises $15 Million | Zoom Invests in Medaica",
       "url": "https://www.healthcareittoday.com/2026/12/29/bean-raises-15-million-zoom-invests-in-medaica/",
@@ -128,47 +180,6 @@
       "date": "2026-12-24",
       "source": "STAT",
       "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
-      "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
-      "date": "2026-12-23",
-      "source": "STAT",
-      "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
-      "url": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
-      "date": "2026-12-23",
-      "source": "Healthcare Dive",
-      "summary": "A Peterson-KFF analysis found employer plans spend more on adults nearing retirement than Medicare does, reviving debate over the costs and consequences of expanding the program.",
-      "tags": [
-        "biz",
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
-      "date": "2026-12-23",
-      "source": "STAT",
-      "summary": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs",
-      "tags": [
-        "biz"
-      ]
-    },
-    {
-      "title": "5 biggest healthcare data breaches in 2026",
-      "url": "https://www.healthcaredive.com/news/5-biggest-healthcare-data-breaches-in-2026/886695/",
-      "date": "2026-12-23",
-      "source": "Healthcare Dive",
-      "summary": "More than 113 million individuals were impacted by the hundreds of data breaches reported to the HHS’ Office for Civil Rights in 2026.",
       "tags": [
         "pol"
       ]

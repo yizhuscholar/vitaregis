@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T18:33:52.567659+00:00",
+  "updated": "2026-12-30T23:10:46.224576+00:00",
   "items": [
+    {
+      "title": "The Impact of Information-Granularity and Prioritization on Patients’ Care Modality Choices",
+      "authors": "Lin Zang, Yue Hu, Ricky Roet-Green, Shujing Sun",
+      "journal": "Management Science",
+      "year": 2026,
+      "url": "https://doi.org/10.1287/mnsc.2024.05550",
+      "utd": true,
+      "ft": true
+    },
     {
       "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
       "authors": "Nur Sunar, Bradley R. Staats",
@@ -25,15 +34,6 @@
       "journal": "Management Science",
       "year": 2026,
       "url": "https://doi.org/10.1287/mnsc.2025.00682",
-      "utd": true,
-      "ft": true
-    },
-    {
-      "title": "The Role of Physician Integration in Alternative Payment Models: The Case of the Comprehensive Joint Replacement Program",
-      "authors": "Christopher J. Chen, Kraig Delana",
-      "journal": "Management Science",
-      "year": 2026,
-      "url": "https://doi.org/10.1287/mnsc.2022.02547",
       "utd": true,
       "ft": true
     },
