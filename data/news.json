@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30T23:10:46.224576+00:00",
+  "updated": "2026-12-31T18:27:08.602842+00:00",
   "items": [
+    {
+      "title": "Corilus Acquires Doctena | Credo Health Acquires Affineon",
+      "url": "https://www.healthcareittoday.com/2026/12/31/corilus-acquires-doctena-credo-health-acquires-affineon/",
+      "date": "2026-12-31",
+      "source": "Healthcare IT Today",
+      "summary": "Check out today’s featured companies who have recently completed an M&A deal, and be sure to check out the full list of past healthcare IT M&A. Corilus Acquires Doctena to Build Integrated Healthcare Operating System…",
+      "tags": [
+        "biz"
+      ]
+    },
     {
       "title": "Transparency Is a Regulation. It Isn’t a Cost-Saving Strategy.",
       "url": "https://www.healthcareittoday.com/2026/12/30/transparency-is-a-regulation-it-isnt-a-cost-saving-strategy/",
@@ -145,16 +155,6 @@
       ]
     },
     {
-      "title": "Bonus Features – December 27, 2026 – Use of AI for diagnostics in dentistry up 67% this year, plus 13 other stories",
-      "url": "https://www.healthcareittoday.com/2026/12/27/bonus-features-december-27-2026-use-of-ai-for-diagnostics-in-dentistry-up-67-this-year-plus-13-other-stories/",
-      "date": "2026-12-27",
-      "source": "Healthcare IT Today",
-      "summary": "Welcome to the weekly edition of Healthcare IT Today Bonus Features. This article will be a weekly roundup of interesting stories, product announcements, new hires, partnerships, research studies, awards, sales, and…",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
       "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
       "date": "2026-12-24",
@@ -162,26 +162,6 @@
       "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
-      "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
-      "date": "2026-12-24",
-      "source": "STAT",
-      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
-      "tags": [
-        "pol"
-      ]
-    },
-    {
-      "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
-      "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
-      "date": "2026-12-24",
-      "source": "STAT",
-      "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-      "tags": [
-        "pol"
       ]
     }
   ]
